@@ -245,6 +245,12 @@ public enum OpenAICatalog {
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
     }
 
+    /// GPT-6 Astra Healthcare
+    public enum Gpt6AstraHealthcare: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
+    }
+
     /// GPT-6 Luna
     public enum Gpt6Luna: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -263,6 +269,12 @@ public enum OpenAICatalog {
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
     }
 
+    /// GPT-6.1 Sol Healthcare
+    public enum Gpt6_1SolHealthcare: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
+    }
+
     /// GPT-6.1 Terra
     public enum Gpt6_1Terra: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -275,8 +287,20 @@ public enum OpenAICatalog {
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
     }
 
+    /// GPT-6.2 Astra Healthcare
+    public enum Gpt6_2AstraHealthcare: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
+    }
+
     /// GPT-6.2 Sol
     public enum Gpt6_2Sol: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
+    }
+
+    /// GPT-6.2 Sol Healthcare
+    public enum Gpt6_2SolHealthcare: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
     }
@@ -746,6 +770,23 @@ extension Efforts.Of where Tag == OpenAICatalog.Gpt6Astra {
     public static var low: Self { Self(listed: "low") }
 }
 
+extension Efforts.Of where Tag == OpenAICatalog.Gpt6AstraHealthcare {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
 extension Efforts.Of where Tag == OpenAICatalog.Gpt6Luna {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
@@ -803,6 +844,23 @@ extension Efforts.Of where Tag == OpenAICatalog.Gpt6_1Sol {
     public static var low: Self { Self(listed: "low") }
 }
 
+extension Efforts.Of where Tag == OpenAICatalog.Gpt6_1SolHealthcare {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
 extension Efforts.Of where Tag == OpenAICatalog.Gpt6_1Terra {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
@@ -840,7 +898,41 @@ extension Efforts.Of where Tag == OpenAICatalog.Gpt6_2Astra {
     public static var low: Self { Self(listed: "low") }
 }
 
+extension Efforts.Of where Tag == OpenAICatalog.Gpt6_2AstraHealthcare {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
 extension Efforts.Of where Tag == OpenAICatalog.Gpt6_2Sol {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
+extension Efforts.Of where Tag == OpenAICatalog.Gpt6_2SolHealthcare {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
 

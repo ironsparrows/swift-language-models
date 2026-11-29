@@ -899,6 +899,23 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6Astra> {
     }
 }
 
+extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6AstraHealthcare> {
+    /// GPT-6 Astra Healthcare
+    public static var gpt6AstraHealthcare: Self {
+        Self(
+            id: "gpt-6-astra-healthcare",
+            displayName: "GPT-6 Astra Healthcare",
+            releaseDate: Date(timeIntervalSince1970: 1_792_179_292),
+            knowledgeCutoff: Date(timeIntervalSince1970: 1_777_507_200),
+            contextSize: 1_050_000,
+            inputModalities: [.image, .pdf, .text],
+            supportedParameters: [.maxOutputTokens, .parallelToolCalls, .reasoning, .structuredOutputs, .toolChoice, .tools],
+            reasoning: .mandatory,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low]
+        )
+    }
+}
+
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6Luna> {
     /// GPT-6 Luna
     public static var gpt6Luna: Self {
@@ -968,6 +985,23 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_1Sol> {
     }
 }
 
+extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_1SolHealthcare> {
+    /// GPT-6.1 Sol Healthcare
+    public static var gpt6_1SolHealthcare: Self {
+        Self(
+            id: "gpt-6.1-sol-healthcare",
+            displayName: "GPT-6.1 Sol Healthcare",
+            releaseDate: Date(timeIntervalSince1970: 1_793_049_919),
+            knowledgeCutoff: Date(timeIntervalSince1970: 1_777_507_200),
+            contextSize: 1_050_000,
+            inputModalities: [.image, .pdf, .text],
+            supportedParameters: [.maxOutputTokens, .parallelToolCalls, .reasoning, .structuredOutputs, .toolChoice, .tools],
+            reasoning: .mandatory,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low]
+        )
+    }
+}
+
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_1Terra> {
     /// GPT-6.1 Terra
     public static var gpt6_1Terra: Self {
@@ -1011,6 +1045,23 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_2Astra> {
     }
 }
 
+extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_2AstraHealthcare> {
+    /// GPT-6.2 Astra Healthcare
+    public static var gpt6_2AstraHealthcare: Self {
+        Self(
+            id: "gpt-6.2-astra-healthcare",
+            displayName: "GPT-6.2 Astra Healthcare",
+            releaseDate: Date(timeIntervalSince1970: 1_793_430_049),
+            knowledgeCutoff: Date(timeIntervalSince1970: 1_779_062_400),
+            contextSize: 1_050_000,
+            inputModalities: [.image, .pdf, .text],
+            supportedParameters: [.maxOutputTokens, .parallelToolCalls, .reasoning, .structuredOutputs, .toolChoice, .tools],
+            reasoning: .mandatory,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low]
+        )
+    }
+}
+
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_2Sol> {
     /// GPT-6.2 Sol
     public static var gpt6_2Sol: Self {
@@ -1018,6 +1069,23 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_2Sol> {
             id: "gpt-6.2-sol",
             displayName: "GPT-6.2 Sol",
             releaseDate: Date(timeIntervalSince1970: 1_793_642_820),
+            knowledgeCutoff: Date(timeIntervalSince1970: 1_780_272_000),
+            contextSize: 1_050_000,
+            inputModalities: [.image, .pdf, .text],
+            supportedParameters: [.maxOutputTokens, .parallelToolCalls, .reasoning, .structuredOutputs, .toolChoice, .tools],
+            reasoning: .mandatory,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low]
+        )
+    }
+}
+
+extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_2SolHealthcare> {
+    /// GPT-6.2 Sol Healthcare
+    public static var gpt6_2SolHealthcare: Self {
+        Self(
+            id: "gpt-6.2-sol-healthcare",
+            displayName: "GPT-6.2 Sol Healthcare",
+            releaseDate: Date(timeIntervalSince1970: 1_793_642_076),
             knowledgeCutoff: Date(timeIntervalSince1970: 1_780_272_000),
             contextSize: 1_050_000,
             inputModalities: [.image, .pdf, .text],
@@ -1157,18 +1225,26 @@ extension OpenAIModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenAIModel<_>.gpt5_6Terra)
         case "gpt-6-astra":
             self.init(OpenAIModel<_>.gpt6Astra)
+        case "gpt-6-astra-healthcare":
+            self.init(OpenAIModel<_>.gpt6AstraHealthcare)
         case "gpt-6-luna":
             self.init(OpenAIModel<_>.gpt6Luna)
         case "gpt-6-sol":
             self.init(OpenAIModel<_>.gpt6Sol)
         case "gpt-6.1-sol":
             self.init(OpenAIModel<_>.gpt6_1Sol)
+        case "gpt-6.1-sol-healthcare":
+            self.init(OpenAIModel<_>.gpt6_1SolHealthcare)
         case "gpt-6.1-terra":
             self.init(OpenAIModel<_>.gpt6_1Terra)
         case "gpt-6.2-astra":
             self.init(OpenAIModel<_>.gpt6_2Astra)
+        case "gpt-6.2-astra-healthcare":
+            self.init(OpenAIModel<_>.gpt6_2AstraHealthcare)
         case "gpt-6.2-sol":
             self.init(OpenAIModel<_>.gpt6_2Sol)
+        case "gpt-6.2-sol-healthcare":
+            self.init(OpenAIModel<_>.gpt6_2SolHealthcare)
         case "o3":
             self.init(OpenAIModel<_>.o3Entry)
         case "o3-2025-04-16":
@@ -1232,12 +1308,16 @@ private let openAICatalogModels: [OpenModel] = [
     OpenModel(OpenAIModel<_>.gpt5_6Sol),
     OpenModel(OpenAIModel<_>.gpt5_6Terra),
     OpenModel(OpenAIModel<_>.gpt6Astra),
+    OpenModel(OpenAIModel<_>.gpt6AstraHealthcare),
     OpenModel(OpenAIModel<_>.gpt6Luna),
     OpenModel(OpenAIModel<_>.gpt6Sol),
     OpenModel(OpenAIModel<_>.gpt6_1Sol),
+    OpenModel(OpenAIModel<_>.gpt6_1SolHealthcare),
     OpenModel(OpenAIModel<_>.gpt6_1Terra),
     OpenModel(OpenAIModel<_>.gpt6_2Astra),
+    OpenModel(OpenAIModel<_>.gpt6_2AstraHealthcare),
     OpenModel(OpenAIModel<_>.gpt6_2Sol),
+    OpenModel(OpenAIModel<_>.gpt6_2SolHealthcare),
     OpenModel(OpenAIModel<_>.o3Entry),
     OpenModel(OpenAIModel<_>.o3_2025_04_16Entry),
 ]

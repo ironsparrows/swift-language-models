@@ -14,9 +14,7 @@
     "models[].cost.context_over_200k.input",
     "models[].cost.context_over_200k.output",
     "models[].cost.input",
-    "models[].cost.input_audio",
     "models[].cost.output",
-    "models[].cost.output_audio",
     "models[].cost.tiers[].cache_read",
     "models[].cost.tiers[].cache_write",
     "models[].cost.tiers[].input",
@@ -73,13 +71,11 @@
       "xhigh"
     ],
     "models[].modalities.input[]" : [
-      "audio",
       "image",
       "pdf",
       "text"
     ],
     "models[].modalities.output[]" : [
-      "audio",
       "image",
       "text"
     ],
@@ -94,8 +90,7 @@
     ],
     "models[].type" : [
       "embedding",
-      "image",
-      "realtime"
+      "image"
     ]
   }
 }
