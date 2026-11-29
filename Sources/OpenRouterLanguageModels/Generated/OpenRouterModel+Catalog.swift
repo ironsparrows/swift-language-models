@@ -708,8 +708,8 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.BaiduErni
                 .tools,
                 .topP,
             ],
-            reasoning: .mandatory,
-            reasoningEfforts: [.high],
+            reasoning: .onByDefault,
+            reasoningEfforts: [.high, .medium, .low, .off],
             defaultReasoningEffort: .high
         )
     }
@@ -1170,7 +1170,12 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.DeepseekD
             supportedParameters: [
                 .frequencyPenalty,
                 .maxTokens,
+                .minP,
+                .presencePenalty,
+                .repetitionPenalty,
                 .responseFormat,
+                .seed,
+                .stop,
                 .structuredOutputs,
                 .temperature,
                 .toolChoice,
@@ -1291,7 +1296,6 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.DeepseekD
                 .frequencyPenalty,
                 .includeReasoning,
                 .logitBias,
-                .logprobs,
                 .maxTokens,
                 .minP,
                 .presencePenalty,
@@ -1305,7 +1309,6 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.DeepseekD
                 .toolChoice,
                 .tools,
                 .topK,
-                .topLogprobs,
                 .topP,
             ],
             reasoning: .offByDefault
@@ -1611,10 +1614,8 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.DeepseekD
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.DotsStudioDots3NotePreviewFree> {
     /// Dots Studio: Dots3-Note Preview (free)
-    @available(*, deprecated, message: "OpenRouter retires this model on 2026-12-31")
-    public static var dotsStudioDots3NotePreviewFree: Self { dotsStudioDots3NotePreviewFreeEntry }
-
-    fileprivate static var dotsStudioDots3NotePreviewFreeEntry: Self {
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
+    public static var dotsStudioDots3NotePreviewFree: Self {
         Self(
             id: "dots-studio/dots-3-note-preview:free",
             displayName: "Dots Studio: Dots3-Note Preview (free)",
@@ -1710,12 +1711,16 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Fireworks
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.GoogleGemini2_5Flash> {
     /// Google: Gemini 2.5 Flash
-    public static var googleGemini2_5Flash: Self {
+    @available(*, deprecated, message: "OpenRouter retires this model on 2026-12-01")
+    public static var googleGemini2_5Flash: Self { googleGemini2_5FlashEntry }
+
+    fileprivate static var googleGemini2_5FlashEntry: Self {
         Self(
             id: "google/gemini-2.5-flash",
             displayName: "Google: Gemini 2.5 Flash",
             releaseDate: Date(timeIntervalSince1970: 1_750_172_488),
             knowledgeCutoff: Date(timeIntervalSince1970: 1_738_281_600),
+            expirationDate: Date(timeIntervalSince1970: 1_796_083_200),
             contextSize: 1_048_576,
             inputModalities: [.audio, .file, .image, .text, .video],
             supportedParameters: [
@@ -1782,12 +1787,16 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.GoogleGem
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.GoogleGemini2_5Pro> {
     /// Google: Gemini 2.5 Pro
-    public static var googleGemini2_5Pro: Self {
+    @available(*, deprecated, message: "OpenRouter retires this model on 2026-12-01")
+    public static var googleGemini2_5Pro: Self { googleGemini2_5ProEntry }
+
+    fileprivate static var googleGemini2_5ProEntry: Self {
         Self(
             id: "google/gemini-2.5-pro",
             displayName: "Google: Gemini 2.5 Pro",
             releaseDate: Date(timeIntervalSince1970: 1_750_169_544),
             knowledgeCutoff: Date(timeIntervalSince1970: 1_738_281_600),
+            expirationDate: Date(timeIntervalSince1970: 1_796_083_200),
             contextSize: 1_048_576,
             inputModalities: [.audio, .file, .image, .text, .video],
             supportedParameters: [
@@ -2819,6 +2828,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Inclusion
                 .responseFormat,
                 .seed,
                 .stop,
+                .structuredOutputs,
                 .temperature,
                 .toolChoice,
                 .tools,
@@ -2909,7 +2919,6 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Inclusion
                 .maxTokens,
                 .presencePenalty,
                 .reasoning,
-                .repetitionPenalty,
                 .responseFormat,
                 .seed,
                 .stop,
@@ -2926,8 +2935,39 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Inclusion
     }
 }
 
+extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.InclusionaiLing3_2Flash> {
+    /// inclusionAI: Ling 3.2 Flash
+    public static var inclusionaiLing3_2Flash: Self {
+        Self(
+            id: "inclusionai/ling-3.2-flash",
+            displayName: "inclusionAI: Ling 3.2 Flash",
+            releaseDate: Date(timeIntervalSince1970: 1_794_591_958),
+            contextSize: 1_048_576,
+            inputModalities: [.image, .text],
+            supportedParameters: [
+                .frequencyPenalty,
+                .includeReasoning,
+                .maxTokens,
+                .presencePenalty,
+                .reasoning,
+                .responseFormat,
+                .seed,
+                .stop,
+                .structuredOutputs,
+                .temperature,
+                .toolChoice,
+                .tools,
+                .topK,
+                .topP,
+            ],
+            reasoning: .onByDefault
+        )
+    }
+}
+
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.InclusionaiLing3_2FlashFree> {
     /// inclusionAI: Ling 3.2 Flash (free)
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var inclusionaiLing3_2FlashFree: Self {
         Self(
             id: "inclusionai/ling-3.2-flash:free",
@@ -2941,6 +2981,39 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Inclusion
                 .maxTokens,
                 .presencePenalty,
                 .reasoning,
+                .responseFormat,
+                .seed,
+                .stop,
+                .structuredOutputs,
+                .temperature,
+                .toolChoice,
+                .tools,
+                .topK,
+                .topP,
+            ],
+            reasoning: .onByDefault
+        )
+    }
+}
+
+extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.InclusionaiLingsante3_1AirVl> {
+    /// inclusionAI: LingSante 3.1 Air VL
+    public static var inclusionaiLingsante3_1AirVl: Self {
+        Self(
+            id: "inclusionai/lingsante-3.1-air-vl",
+            displayName: "inclusionAI: LingSante 3.1 Air VL",
+            releaseDate: Date(timeIntervalSince1970: 1_795_705_284),
+            contextSize: 131_072,
+            inputModalities: [.image, .text],
+            supportedParameters: [
+                .frequencyPenalty,
+                .includeReasoning,
+                .logitBias,
+                .maxTokens,
+                .minP,
+                .presencePenalty,
+                .reasoning,
+                .repetitionPenalty,
                 .responseFormat,
                 .seed,
                 .stop,
@@ -3853,21 +3926,17 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.MinimaxMi
             id: "minimax/minimax-m2.5",
             displayName: "MiniMax: MiniMax M2.5",
             releaseDate: Date(timeIntervalSince1970: 1_770_908_502),
-            contextSize: 198_000,
+            contextSize: 65_536,
             supportedParameters: [
-                .frequencyPenalty,
                 .includeReasoning,
                 .logprobs,
                 .maxTokens,
-                .presencePenalty,
                 .reasoning,
                 .responseFormat,
-                .stop,
                 .structuredOutputs,
                 .temperature,
                 .toolChoice,
                 .tools,
-                .topK,
                 .topLogprobs,
                 .topP,
             ],
@@ -4211,6 +4280,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Mistralai
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.MistralaiMistralMedium3> {
     /// Mistral: Mistral Medium 3
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var mistralaiMistralMedium3: Self {
         Self(
             id: "mistralai/mistral-medium-3",
@@ -4274,6 +4344,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Mistralai
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.MistralaiMistralMedium3_1> {
     /// Mistral: Mistral Medium 3.1
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var mistralaiMistralMedium3_1: Self {
         Self(
             id: "mistralai/mistral-medium-3.1",
@@ -4582,6 +4653,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Moondream
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.MoonshotaiKimiK2> {
     /// MoonshotAI: Kimi K2 0711
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var moonshotaiKimiK2: Self {
         Self(
             id: "moonshotai/kimi-k2",
@@ -4638,6 +4710,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Moonshota
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.MoonshotaiKimiK2Thinking> {
     /// MoonshotAI: Kimi K2 Thinking
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var moonshotaiKimiK2Thinking: Self {
         Self(
             id: "moonshotai/kimi-k2-thinking",
@@ -4678,11 +4751,8 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Moonshota
             supportedParameters: [
                 .frequencyPenalty,
                 .includeReasoning,
-                .logprobs,
                 .maxTokens,
-                .presencePenalty,
                 .reasoning,
-                .repetitionPenalty,
                 .responseFormat,
                 .seed,
                 .stop,
@@ -4691,7 +4761,6 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Moonshota
                 .toolChoice,
                 .tools,
                 .topK,
-                .topLogprobs,
                 .topP,
             ],
             reasoning: .onByDefault
@@ -4824,6 +4893,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Moonshota
                 .logprobs,
                 .maxTokens,
                 .minP,
+                .parallelToolCalls,
                 .presencePenalty,
                 .reasoning,
                 .reasoningEffort,
@@ -7881,6 +7951,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.QwenQwen3
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.QwenQwen3_235bA22bThinking2507> {
     /// Qwen: Qwen3 235B A22B Thinking 2507
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var qwenQwen3_235bA22bThinking2507: Self {
         Self(
             id: "qwen/qwen3-235b-a22b-thinking-2507",
@@ -8196,7 +8267,6 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.QwenQwen3
             supportedParameters: [
                 .frequencyPenalty,
                 .logitBias,
-                .logprobs,
                 .maxTokens,
                 .minP,
                 .presencePenalty,
@@ -8209,7 +8279,6 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.QwenQwen3
                 .toolChoice,
                 .tools,
                 .topK,
-                .topLogprobs,
                 .topP,
             ]
         )
@@ -8293,7 +8362,6 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.QwenQwen3
                 .maxTokens,
                 .presencePenalty,
                 .reasoning,
-                .repetitionPenalty,
                 .responseFormat,
                 .seed,
                 .stop,
@@ -8595,6 +8663,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.QwenQwen3
                 .includeReasoning,
                 .logitBias,
                 .logprobs,
+                .maxCompletionTokens,
                 .maxTokens,
                 .minP,
                 .presencePenalty,
@@ -8783,7 +8852,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.QwenQwen3
             id: "qwen/qwen3.8-2.4t-a95b",
             displayName: "Qwen: Qwen3.8 2.4T A95B",
             releaseDate: Date(timeIntervalSince1970: 1_786_551_702),
-            contextSize: 1_048_576,
+            contextSize: 1_000_000,
             supportedParameters: [
                 .frequencyPenalty,
                 .includeReasoning,
@@ -8826,6 +8895,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.QwenQwen3
                 .includeReasoning,
                 .logitBias,
                 .logprobs,
+                .maxCompletionTokens,
                 .maxTokens,
                 .minP,
                 .presencePenalty,
@@ -8865,8 +8935,10 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.QwenQwen3
                 .includeReasoning,
                 .logprobs,
                 .maxTokens,
+                .minP,
                 .presencePenalty,
                 .reasoning,
+                .repetitionPenalty,
                 .responseFormat,
                 .seed,
                 .stop,
@@ -9486,25 +9558,21 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.StepfunSt
             id: "stepfun/step-3.7-flash",
             displayName: "StepFun: Step 3.7 Flash",
             releaseDate: Date(timeIntervalSince1970: 1_779_985_069),
-            contextSize: 262_144,
+            contextSize: 256_000,
             inputModalities: [.image, .text, .video],
             supportedParameters: [
                 .frequencyPenalty,
                 .includeReasoning,
                 .logprobs,
                 .maxTokens,
-                .presencePenalty,
                 .reasoning,
                 .reasoningEffort,
-                .repetitionPenalty,
                 .responseFormat,
-                .seed,
                 .stop,
                 .structuredOutputs,
                 .temperature,
                 .toolChoice,
                 .tools,
-                .topK,
                 .topLogprobs,
                 .topP,
             ],
@@ -9627,23 +9695,17 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.TencentHy
             releaseDate: Date(timeIntervalSince1970: 1_783_344_048),
             contextSize: 262_144,
             supportedParameters: [
-                .frequencyPenalty,
                 .includeReasoning,
                 .maxCompletionTokens,
                 .maxTokens,
-                .presencePenalty,
                 .reasoning,
                 .reasoningEffort,
-                .repetitionPenalty,
                 .responseFormat,
-                .seed,
                 .stop,
                 .structuredOutputs,
                 .temperature,
                 .toolChoice,
                 .tools,
-                .topK,
-                .topP,
             ],
             reasoning: .onByDefault,
             reasoningEfforts: [.high, .low, .off],
@@ -9728,16 +9790,26 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.TencentHy
             contextSize: 1_048_576,
             inputModalities: [.image, .text],
             supportedParameters: [
+                .frequencyPenalty,
                 .includeReasoning,
+                .logitBias,
+                .logprobs,
                 .maxCompletionTokens,
                 .maxTokens,
+                .minP,
+                .presencePenalty,
                 .reasoning,
+                .repetitionPenalty,
                 .responseFormat,
+                .seed,
                 .stop,
                 .structuredOutputs,
                 .temperature,
                 .toolChoice,
                 .tools,
+                .topK,
+                .topLogprobs,
+                .topP,
             ],
             reasoning: .onByDefault
         )
@@ -9755,16 +9827,12 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.TencentHy
             supportedParameters: [
                 .frequencyPenalty,
                 .includeReasoning,
-                .logitBias,
                 .maxCompletionTokens,
                 .maxTokens,
-                .minP,
                 .presencePenalty,
                 .reasoning,
                 .reasoningEffort,
-                .repetitionPenalty,
                 .responseFormat,
-                .seed,
                 .stop,
                 .structuredOutputs,
                 .temperature,
@@ -9879,6 +9947,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Thinkingm
                 .frequencyPenalty,
                 .includeReasoning,
                 .logitBias,
+                .logprobs,
                 .maxTokens,
                 .minP,
                 .presencePenalty,
@@ -9890,6 +9959,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Thinkingm
                 .toolChoice,
                 .tools,
                 .topK,
+                .topLogprobs,
                 .topP,
             ],
             reasoning: .onByDefault,
@@ -9911,6 +9981,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Thinkingm
             supportedParameters: [
                 .frequencyPenalty,
                 .includeReasoning,
+                .logitBias,
                 .logprobs,
                 .maxCompletionTokens,
                 .maxTokens,
@@ -10028,6 +10099,36 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Thinkingm
     }
 }
 
+extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.TngtechDeepseekR1t2Chimera> {
+    /// TNG: DeepSeek R1T2 Chimera
+    public static var tngtechDeepseekR1t2Chimera: Self {
+        Self(
+            id: "tngtech/deepseek-r1t2-chimera",
+            displayName: "TNG: DeepSeek R1T2 Chimera",
+            releaseDate: Date(timeIntervalSince1970: 1_751_986_985),
+            knowledgeCutoff: Date(timeIntervalSince1970: 1_722_384_000),
+            contextSize: 131_072,
+            supportedParameters: [
+                .frequencyPenalty,
+                .includeReasoning,
+                .maxTokens,
+                .minP,
+                .presencePenalty,
+                .reasoning,
+                .repetitionPenalty,
+                .responseFormat,
+                .seed,
+                .stop,
+                .structuredOutputs,
+                .temperature,
+                .topK,
+                .topP,
+            ],
+            reasoning: .mandatory
+        )
+    }
+}
+
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.TypesafeJevRouter> {
     /// TypeSafe: Jev Router
     public static var typesafeJevRouter: Self {
@@ -10070,6 +10171,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.TypesafeJ
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UnbiasedPareto26_10> {
     /// Pareto 26.10
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var unbiasedPareto26_10: Self {
         Self(
             id: "unbiased/pareto-26.10",
@@ -10084,6 +10186,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UnbiasedP
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UnbiasedPareto26_10Preview> {
     /// Pareto 26.10 Preview
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var unbiasedPareto26_10Preview: Self {
         Self(
             id: "unbiased/pareto-26.10-preview",
@@ -10098,6 +10201,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UnbiasedP
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UnbiasedPareto26_9> {
     /// Pareto 26.9
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var unbiasedPareto26_9: Self {
         Self(
             id: "unbiased/pareto-26.9",
@@ -10141,6 +10245,36 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.Undi95Rem
     }
 }
 
+extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UpstageSolarMini4_5> {
+    /// Upstage: Solar Mini 4.5 (Preview)
+    public static var upstageSolarMini4_5: Self {
+        Self(
+            id: "upstage/solar-mini-4-5",
+            displayName: "Upstage: Solar Mini 4.5 (Preview)",
+            releaseDate: Date(timeIntervalSince1970: 1_795_562_304),
+            contextSize: 524_288,
+            supportedParameters: [
+                .frequencyPenalty,
+                .includeReasoning,
+                .maxTokens,
+                .parallelToolCalls,
+                .presencePenalty,
+                .reasoning,
+                .reasoningEffort,
+                .responseFormat,
+                .structuredOutputs,
+                .temperature,
+                .toolChoice,
+                .tools,
+                .topP,
+            ],
+            reasoning: .offByDefault,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low, .minimal, .off],
+            defaultReasoningEffort: .medium
+        )
+    }
+}
+
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UpstageSolarMini4> {
     /// Upstage: Solar Mini 4
     public static var upstageSolarMini4: Self {
@@ -10148,6 +10282,36 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UpstageSo
             id: "upstage/solar-mini4",
             displayName: "Upstage: Solar Mini 4",
             releaseDate: Date(timeIntervalSince1970: 1_790_160_358),
+            contextSize: 524_288,
+            supportedParameters: [
+                .frequencyPenalty,
+                .includeReasoning,
+                .maxTokens,
+                .parallelToolCalls,
+                .presencePenalty,
+                .reasoning,
+                .reasoningEffort,
+                .responseFormat,
+                .structuredOutputs,
+                .temperature,
+                .toolChoice,
+                .tools,
+                .topP,
+            ],
+            reasoning: .offByDefault,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low, .minimal, .off],
+            defaultReasoningEffort: .medium
+        )
+    }
+}
+
+extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UpstageSolarPro4Contributor> {
+    /// Upstage: Solar Pro 4 Contributor
+    public static var upstageSolarPro4Contributor: Self {
+        Self(
+            id: "upstage/solar-pro-4-contributor",
+            displayName: "Upstage: Solar Pro 4 Contributor",
+            releaseDate: Date(timeIntervalSince1970: 1_795_562_304),
             contextSize: 524_288,
             supportedParameters: [
                 .frequencyPenalty,
@@ -10436,6 +10600,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.XAiGrokBu
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.XiaomiMimoV2_5> {
     /// Xiaomi: MiMo-V2.5
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var xiaomiMimoV2_5: Self {
         Self(
             id: "xiaomi/mimo-v2.5",
@@ -10465,6 +10630,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.XiaomiMim
 
 extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.XiaomiMimoV2_5Pro> {
     /// Xiaomi: MiMo-V2.5-Pro
+    @available(*, deprecated, message: "Removed from OpenRouter on 2026-11-29")
     public static var xiaomiMimoV2_5Pro: Self {
         Self(
             id: "xiaomi/mimo-v2.5-pro",
@@ -10518,6 +10684,38 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.XiaomiMim
                 .tools,
                 .topK,
                 .topLogprobs,
+                .topP,
+            ],
+            reasoning: .offByDefault
+        )
+    }
+}
+
+extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.XiaomiMimoV2_6FlashMopd> {
+    /// Xiaomi: MiMo-V2.6-Flash-MOPD
+    public static var xiaomiMimoV2_6FlashMopd: Self {
+        Self(
+            id: "xiaomi/mimo-v2.6-flash-mopd",
+            displayName: "Xiaomi: MiMo-V2.6-Flash-MOPD",
+            releaseDate: Date(timeIntervalSince1970: 1_795_456_634),
+            contextSize: 1_048_576,
+            inputModalities: [.audio, .image, .text, .video],
+            supportedParameters: [
+                .frequencyPenalty,
+                .includeReasoning,
+                .maxTokens,
+                .minP,
+                .presencePenalty,
+                .reasoning,
+                .repetitionPenalty,
+                .responseFormat,
+                .seed,
+                .stop,
+                .structuredOutputs,
+                .temperature,
+                .toolChoice,
+                .tools,
+                .topK,
                 .topP,
             ],
             reasoning: .offByDefault
@@ -10662,11 +10860,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.ZAiGlm4_5
                 .frequencyPenalty,
                 .includeReasoning,
                 .maxTokens,
-                .presencePenalty,
                 .reasoning,
-                .repetitionPenalty,
-                .seed,
-                .stop,
                 .temperature,
                 .toolChoice,
                 .tools,
@@ -10693,15 +10887,10 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.ZAiGlm4_5
             contextSize: 65_536,
             inputModalities: [.image, .text],
             supportedParameters: [
-                .frequencyPenalty,
                 .includeReasoning,
                 .maxTokens,
-                .presencePenalty,
                 .reasoning,
-                .repetitionPenalty,
                 .responseFormat,
-                .seed,
-                .stop,
                 .temperature,
                 .toolChoice,
                 .tools,
@@ -10721,7 +10910,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.ZAiGlm4_6
             displayName: "Z.ai: GLM 4.6",
             releaseDate: Date(timeIntervalSince1970: 1_759_235_576),
             knowledgeCutoff: Date(timeIntervalSince1970: 1_743_379_200),
-            contextSize: 204_800,
+            contextSize: 202_752,
             supportedParameters: [
                 .frequencyPenalty,
                 .includeReasoning,
@@ -10755,22 +10944,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.ZAiGlm4_6
             releaseDate: Date(timeIntervalSince1970: 1_765_207_462),
             contextSize: 131_072,
             inputModalities: [.image, .text, .video],
-            supportedParameters: [
-                .frequencyPenalty,
-                .includeReasoning,
-                .maxTokens,
-                .presencePenalty,
-                .reasoning,
-                .repetitionPenalty,
-                .responseFormat,
-                .seed,
-                .stop,
-                .temperature,
-                .toolChoice,
-                .tools,
-                .topK,
-                .topP,
-            ],
+            supportedParameters: [.includeReasoning, .maxTokens, .reasoning, .temperature, .toolChoice, .tools, .topK, .topP],
             reasoning: .offByDefault
         )
     }
@@ -10816,7 +10990,7 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.ZAiGlm4_7
             id: "z-ai/glm-4.7-flash",
             displayName: "Z.ai: GLM 4.7 Flash",
             releaseDate: Date(timeIntervalSince1970: 1_768_833_913),
-            contextSize: 200_000,
+            contextSize: 131_072,
             supportedParameters: [
                 .frequencyPenalty,
                 .includeReasoning,
@@ -11696,9 +11870,9 @@ extension OpenRouterModel where Effort == Efforts.Of<OpenRouterCatalog.UnbiasedP
             displayName: "Pareto Latest",
             releaseDate: Date(timeIntervalSince1970: 1_791_933_050),
             aliasTarget: "unbiased/pareto-26.10",
-            contextSize: 1_048_576,
+            contextSize: 262_144,
             inputModalities: [.image, .text],
-            supportedParameters: [.maxTokens, .temperature, .toolChoice, .tools, .topP]
+            supportedParameters: []
         )
     }
 }
@@ -11937,20 +12111,18 @@ extension OpenRouterModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenRouterModel<_>.deepseekDeepseekV4_1Flash)
         case "deepseek/deepseek-v4.1-flash-1017":
             self.init(OpenRouterModel<_>.deepseekDeepseekV4_1Flash1017)
-        case "dots-studio/dots-3-note-preview:free":
-            self.init(OpenRouterModel<_>.dotsStudioDots3NotePreviewFreeEntry)
         case "elorian/glimpse":
             self.init(OpenRouterModel<_>.elorianGlimpse)
         case "fireworks/ember-1":
             self.init(OpenRouterModel<_>.fireworksEmber1)
         case "google/gemini-2.5-flash":
-            self.init(OpenRouterModel<_>.googleGemini2_5Flash)
+            self.init(OpenRouterModel<_>.googleGemini2_5FlashEntry)
         case "google/gemini-2.5-flash-image":
             self.init(OpenRouterModel<_>.googleGemini2_5FlashImage)
         case "google/gemini-2.5-flash-lite":
             self.init(OpenRouterModel<_>.googleGemini2_5FlashLite)
         case "google/gemini-2.5-pro":
-            self.init(OpenRouterModel<_>.googleGemini2_5Pro)
+            self.init(OpenRouterModel<_>.googleGemini2_5ProEntry)
         case "google/gemini-2.5-pro-preview":
             self.init(OpenRouterModel<_>.googleGemini2_5ProPreview)
         case "google/gemini-3-flash-preview":
@@ -12029,8 +12201,10 @@ extension OpenRouterModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenRouterModel<_>.inclusionaiLing3_0Tiny)
         case "inclusionai/ling-3.1-flash":
             self.init(OpenRouterModel<_>.inclusionaiLing3_1Flash)
-        case "inclusionai/ling-3.2-flash:free":
-            self.init(OpenRouterModel<_>.inclusionaiLing3_2FlashFree)
+        case "inclusionai/ling-3.2-flash":
+            self.init(OpenRouterModel<_>.inclusionaiLing3_2Flash)
+        case "inclusionai/lingsante-3.1-air-vl":
+            self.init(OpenRouterModel<_>.inclusionaiLingsante3_1AirVl)
         case "inference-net/schematron-v2-small":
             self.init(OpenRouterModel<_>.inferenceNetSchematronV2Small)
         case "inference-net/schematron-v2-turbo":
@@ -12105,12 +12279,8 @@ extension OpenRouterModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenRouterModel<_>.mistralaiMistralLarge2512)
         case "mistralai/mistral-large-4-0":
             self.init(OpenRouterModel<_>.mistralaiMistralLarge4_0)
-        case "mistralai/mistral-medium-3":
-            self.init(OpenRouterModel<_>.mistralaiMistralMedium3)
         case "mistralai/mistral-medium-3-5":
             self.init(OpenRouterModel<_>.mistralaiMistralMedium3_5Entry)
-        case "mistralai/mistral-medium-3.1":
-            self.init(OpenRouterModel<_>.mistralaiMistralMedium3_1)
         case "mistralai/mistral-nemo":
             self.init(OpenRouterModel<_>.mistralaiMistralNemo)
         case "mistralai/mistral-saba":
@@ -12133,12 +12303,8 @@ extension OpenRouterModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenRouterModel<_>.moondreamMoondream3Preview)
         case "moondream/moondream3.1-9b-a2b":
             self.init(OpenRouterModel<_>.moondreamMoondream3_1_9bA2b)
-        case "moonshotai/kimi-k2":
-            self.init(OpenRouterModel<_>.moonshotaiKimiK2)
         case "moonshotai/kimi-k2-0905":
             self.init(OpenRouterModel<_>.moonshotaiKimiK2_0905)
-        case "moonshotai/kimi-k2-thinking":
-            self.init(OpenRouterModel<_>.moonshotaiKimiK2Thinking)
         case "moonshotai/kimi-k2.5":
             self.init(OpenRouterModel<_>.moonshotaiKimiK2_5)
         case "moonshotai/kimi-k2.6":
@@ -12357,8 +12523,6 @@ extension OpenRouterModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenRouterModel<_>.qwenQwen3_14b)
         case "qwen/qwen3-235b-a22b-2507":
             self.init(OpenRouterModel<_>.qwenQwen3_235bA22b2507)
-        case "qwen/qwen3-235b-a22b-thinking-2507":
-            self.init(OpenRouterModel<_>.qwenQwen3_235bA22bThinking2507)
         case "qwen/qwen3-30b-a3b":
             self.init(OpenRouterModel<_>.qwenQwen3_30bA3b)
         case "qwen/qwen3-30b-a3b-instruct-2507":
@@ -12489,18 +12653,18 @@ extension OpenRouterModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenRouterModel<_>.thinkingmachinesInkling2Small)
         case "thinkingmachines/inkling-small":
             self.init(OpenRouterModel<_>.thinkingmachinesInklingSmall)
+        case "tngtech/deepseek-r1t2-chimera":
+            self.init(OpenRouterModel<_>.tngtechDeepseekR1t2Chimera)
         case "typesafe/jev-router":
             self.init(OpenRouterModel<_>.typesafeJevRouter)
-        case "unbiased/pareto-26.10":
-            self.init(OpenRouterModel<_>.unbiasedPareto26_10)
-        case "unbiased/pareto-26.10-preview":
-            self.init(OpenRouterModel<_>.unbiasedPareto26_10Preview)
-        case "unbiased/pareto-26.9":
-            self.init(OpenRouterModel<_>.unbiasedPareto26_9)
         case "undi95/remm-slerp-l2-13b":
             self.init(OpenRouterModel<_>.undi95RemmSlerpL2_13b)
+        case "upstage/solar-mini-4-5":
+            self.init(OpenRouterModel<_>.upstageSolarMini4_5)
         case "upstage/solar-mini4":
             self.init(OpenRouterModel<_>.upstageSolarMini4)
+        case "upstage/solar-pro-4-contributor":
+            self.init(OpenRouterModel<_>.upstageSolarPro4Contributor)
         case "upstage/solar-pro4":
             self.init(OpenRouterModel<_>.upstageSolarPro4)
         case "writer/palmyra-x5":
@@ -12517,12 +12681,10 @@ extension OpenRouterModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenRouterModel<_>.xAiGrok4_6)
         case "x-ai/grok-4.7":
             self.init(OpenRouterModel<_>.xAiGrok4_7)
-        case "xiaomi/mimo-v2.5":
-            self.init(OpenRouterModel<_>.xiaomiMimoV2_5)
-        case "xiaomi/mimo-v2.5-pro":
-            self.init(OpenRouterModel<_>.xiaomiMimoV2_5Pro)
         case "xiaomi/mimo-v2.6-flash":
             self.init(OpenRouterModel<_>.xiaomiMimoV2_6Flash)
+        case "xiaomi/mimo-v2.6-flash-mopd":
+            self.init(OpenRouterModel<_>.xiaomiMimoV2_6FlashMopd)
         case "xiaomi/mimo-v2.6-pro":
             self.init(OpenRouterModel<_>.xiaomiMimoV2_6Pro)
         case "xiaomi/mimo-v2.6-pro-ultraspeed":
@@ -12672,13 +12834,12 @@ private let openRouterCatalogModels: [OpenModel] = [
     OpenModel(OpenRouterModel<_>.deepseekDeepseekV4Pro0813),
     OpenModel(OpenRouterModel<_>.deepseekDeepseekV4_1Flash),
     OpenModel(OpenRouterModel<_>.deepseekDeepseekV4_1Flash1017),
-    OpenModel(OpenRouterModel<_>.dotsStudioDots3NotePreviewFreeEntry),
     OpenModel(OpenRouterModel<_>.elorianGlimpse),
     OpenModel(OpenRouterModel<_>.fireworksEmber1),
-    OpenModel(OpenRouterModel<_>.googleGemini2_5Flash),
+    OpenModel(OpenRouterModel<_>.googleGemini2_5FlashEntry),
     OpenModel(OpenRouterModel<_>.googleGemini2_5FlashImage),
     OpenModel(OpenRouterModel<_>.googleGemini2_5FlashLite),
-    OpenModel(OpenRouterModel<_>.googleGemini2_5Pro),
+    OpenModel(OpenRouterModel<_>.googleGemini2_5ProEntry),
     OpenModel(OpenRouterModel<_>.googleGemini2_5ProPreview),
     OpenModel(OpenRouterModel<_>.googleGemini3FlashPreview),
     OpenModel(OpenRouterModel<_>.googleGemini3ProImage),
@@ -12718,7 +12879,8 @@ private let openRouterCatalogModels: [OpenModel] = [
     OpenModel(OpenRouterModel<_>.inclusionaiLing3_0FlashVl),
     OpenModel(OpenRouterModel<_>.inclusionaiLing3_0Tiny),
     OpenModel(OpenRouterModel<_>.inclusionaiLing3_1Flash),
-    OpenModel(OpenRouterModel<_>.inclusionaiLing3_2FlashFree),
+    OpenModel(OpenRouterModel<_>.inclusionaiLing3_2Flash),
+    OpenModel(OpenRouterModel<_>.inclusionaiLingsante3_1AirVl),
     OpenModel(OpenRouterModel<_>.inferenceNetSchematronV2Small),
     OpenModel(OpenRouterModel<_>.inferenceNetSchematronV2Turbo),
     OpenModel(OpenRouterModel<_>.ktMidmK3_0Pro),
@@ -12756,9 +12918,7 @@ private let openRouterCatalogModels: [OpenModel] = [
     OpenModel(OpenRouterModel<_>.mistralaiMistralLarge2407),
     OpenModel(OpenRouterModel<_>.mistralaiMistralLarge2512),
     OpenModel(OpenRouterModel<_>.mistralaiMistralLarge4_0),
-    OpenModel(OpenRouterModel<_>.mistralaiMistralMedium3),
     OpenModel(OpenRouterModel<_>.mistralaiMistralMedium3_5Entry),
-    OpenModel(OpenRouterModel<_>.mistralaiMistralMedium3_1),
     OpenModel(OpenRouterModel<_>.mistralaiMistralNemo),
     OpenModel(OpenRouterModel<_>.mistralaiMistralSaba),
     OpenModel(OpenRouterModel<_>.mistralaiMistralSmall24bInstruct2501),
@@ -12770,9 +12930,7 @@ private let openRouterCatalogModels: [OpenModel] = [
     OpenModel(OpenRouterModel<_>.mistralaiVoxtralSmall24b2507),
     OpenModel(OpenRouterModel<_>.moondreamMoondream3Preview),
     OpenModel(OpenRouterModel<_>.moondreamMoondream3_1_9bA2b),
-    OpenModel(OpenRouterModel<_>.moonshotaiKimiK2),
     OpenModel(OpenRouterModel<_>.moonshotaiKimiK2_0905),
-    OpenModel(OpenRouterModel<_>.moonshotaiKimiK2Thinking),
     OpenModel(OpenRouterModel<_>.moonshotaiKimiK2_5),
     OpenModel(OpenRouterModel<_>.moonshotaiKimiK2_6),
     OpenModel(OpenRouterModel<_>.moonshotaiKimiK2_7Code),
@@ -12882,7 +13040,6 @@ private let openRouterCatalogModels: [OpenModel] = [
     OpenModel(OpenRouterModel<_>.qwenQwen2_5Vl72bInstruct),
     OpenModel(OpenRouterModel<_>.qwenQwen3_14b),
     OpenModel(OpenRouterModel<_>.qwenQwen3_235bA22b2507),
-    OpenModel(OpenRouterModel<_>.qwenQwen3_235bA22bThinking2507),
     OpenModel(OpenRouterModel<_>.qwenQwen3_30bA3b),
     OpenModel(OpenRouterModel<_>.qwenQwen3_30bA3bInstruct2507),
     OpenModel(OpenRouterModel<_>.qwenQwen3_32b),
@@ -12948,12 +13105,12 @@ private let openRouterCatalogModels: [OpenModel] = [
     OpenModel(OpenRouterModel<_>.thinkingmachinesInkling2Mini),
     OpenModel(OpenRouterModel<_>.thinkingmachinesInkling2Small),
     OpenModel(OpenRouterModel<_>.thinkingmachinesInklingSmall),
+    OpenModel(OpenRouterModel<_>.tngtechDeepseekR1t2Chimera),
     OpenModel(OpenRouterModel<_>.typesafeJevRouter),
-    OpenModel(OpenRouterModel<_>.unbiasedPareto26_10),
-    OpenModel(OpenRouterModel<_>.unbiasedPareto26_10Preview),
-    OpenModel(OpenRouterModel<_>.unbiasedPareto26_9),
     OpenModel(OpenRouterModel<_>.undi95RemmSlerpL2_13b),
+    OpenModel(OpenRouterModel<_>.upstageSolarMini4_5),
     OpenModel(OpenRouterModel<_>.upstageSolarMini4),
+    OpenModel(OpenRouterModel<_>.upstageSolarPro4Contributor),
     OpenModel(OpenRouterModel<_>.upstageSolarPro4),
     OpenModel(OpenRouterModel<_>.writerPalmyraX5),
     OpenModel(OpenRouterModel<_>.xAiGrok4_20),
@@ -12962,9 +13119,8 @@ private let openRouterCatalogModels: [OpenModel] = [
     OpenModel(OpenRouterModel<_>.xAiGrok4_5),
     OpenModel(OpenRouterModel<_>.xAiGrok4_6),
     OpenModel(OpenRouterModel<_>.xAiGrok4_7),
-    OpenModel(OpenRouterModel<_>.xiaomiMimoV2_5),
-    OpenModel(OpenRouterModel<_>.xiaomiMimoV2_5Pro),
     OpenModel(OpenRouterModel<_>.xiaomiMimoV2_6Flash),
+    OpenModel(OpenRouterModel<_>.xiaomiMimoV2_6FlashMopd),
     OpenModel(OpenRouterModel<_>.xiaomiMimoV2_6Pro),
     OpenModel(OpenRouterModel<_>.xiaomiMimoV2_6ProUltraspeed),
     OpenModel(OpenRouterModel<_>.zAiGlm4_5Entry),

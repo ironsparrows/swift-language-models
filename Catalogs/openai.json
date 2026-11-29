@@ -1282,6 +1282,38 @@
     {
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1050000,
+      "displayName" : "GPT-6 Astra Healthcare",
+      "id" : "gpt-6-astra-healthcare",
+      "inputModalities" : [
+        "image",
+        "pdf",
+        "text"
+      ],
+      "knowledgeCutoff" : "2026-04-30",
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "releasedAt" : 1792179292,
+      "supportedParameters" : [
+        "max_output_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "structured_outputs",
+        "tool_choice",
+        "tools"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1050000,
       "displayName" : "GPT-6 Luna",
       "id" : "gpt-6-luna",
       "inputModalities" : [
@@ -1384,6 +1416,38 @@
     {
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1050000,
+      "displayName" : "GPT-6.1 Sol Healthcare",
+      "id" : "gpt-6.1-sol-healthcare",
+      "inputModalities" : [
+        "image",
+        "pdf",
+        "text"
+      ],
+      "knowledgeCutoff" : "2026-04-30",
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "releasedAt" : 1793049919,
+      "supportedParameters" : [
+        "max_output_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "structured_outputs",
+        "tool_choice",
+        "tools"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1050000,
       "displayName" : "GPT-6.1 Terra",
       "id" : "gpt-6.1-terra",
       "inputModalities" : [
@@ -1451,6 +1515,38 @@
     {
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1050000,
+      "displayName" : "GPT-6.2 Astra Healthcare",
+      "id" : "gpt-6.2-astra-healthcare",
+      "inputModalities" : [
+        "image",
+        "pdf",
+        "text"
+      ],
+      "knowledgeCutoff" : "2026-05-18",
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "releasedAt" : 1793430049,
+      "supportedParameters" : [
+        "max_output_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "structured_outputs",
+        "tool_choice",
+        "tools"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1050000,
       "displayName" : "GPT-6.2 Sol",
       "id" : "gpt-6.2-sol",
       "inputModalities" : [
@@ -1471,6 +1567,38 @@
         "low"
       ],
       "releasedAt" : 1793642820,
+      "supportedParameters" : [
+        "max_output_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "structured_outputs",
+        "tool_choice",
+        "tools"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1050000,
+      "displayName" : "GPT-6.2 Sol Healthcare",
+      "id" : "gpt-6.2-sol-healthcare",
+      "inputModalities" : [
+        "image",
+        "pdf",
+        "text"
+      ],
+      "knowledgeCutoff" : "2026-06-01",
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "releasedAt" : 1793642076,
       "supportedParameters" : [
         "max_output_tokens",
         "parallel_tool_calls",

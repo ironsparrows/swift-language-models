@@ -176,7 +176,7 @@ public enum OpenRouterCatalog {
     /// Baidu: ERNIE-5.5-Flash-Preview (free)
     public enum BaiduErnie5_5FlashPreviewFree: Efforts.List {
         /// The levels the model accepts, highest first.
-        public static var efforts: [String] { ["high"] }
+        public static var efforts: [String] { ["high", "medium", "low", "none"] }
     }
 
     /// Baidu: ERNIE-Light-DT-1.0
@@ -629,8 +629,20 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { [] }
     }
 
+    /// inclusionAI: Ling 3.2 Flash
+    public enum InclusionaiLing3_2Flash: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
     /// inclusionAI: Ling 3.2 Flash (free)
     public enum InclusionaiLing3_2FlashFree: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
+    /// inclusionAI: LingSante 3.1 Air VL
+    public enum InclusionaiLingsante3_1AirVl: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { [] }
     }
@@ -2081,6 +2093,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["max", "high", "medium", "low", "minimal", "none"] }
     }
 
+    /// TNG: DeepSeek R1T2 Chimera
+    public enum TngtechDeepseekR1t2Chimera: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
     /// TypeSafe: Jev Router
     public enum TypesafeJevRouter: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -2111,8 +2129,20 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { [] }
     }
 
+    /// Upstage: Solar Mini 4.5 (Preview)
+    public enum UpstageSolarMini4_5: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low", "minimal", "none"] }
+    }
+
     /// Upstage: Solar Mini 4
     public enum UpstageSolarMini4: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low", "minimal", "none"] }
+    }
+
+    /// Upstage: Solar Pro 4 Contributor
+    public enum UpstageSolarPro4Contributor: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low", "minimal", "none"] }
     }
@@ -2185,6 +2215,12 @@ public enum OpenRouterCatalog {
 
     /// Xiaomi: MiMo-V2.6-Flash
     public enum XiaomiMimoV2_6Flash: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
+    /// Xiaomi: MiMo-V2.6-Flash-MOPD
+    public enum XiaomiMimoV2_6FlashMopd: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { [] }
     }
@@ -2668,6 +2704,15 @@ extension Efforts.Of where Tag == OpenRouterCatalog.AnthropicClaudeSonnet5_5 {
 extension Efforts.Of where Tag == OpenRouterCatalog.BaiduErnie5_5FlashPreviewFree {
     /// The `high` effort.
     public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
 }
 
 extension Efforts.Of where Tag == OpenRouterCatalog.BaiduErnieLightDt1_0Intl {
@@ -4444,7 +4489,53 @@ extension Efforts.Of where Tag == OpenRouterCatalog.ThinkingmachinesInklingSmall
     public static var off: Self { Self(listed: "none") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.UpstageSolarMini4_5 {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `minimal` effort.
+    public static var minimal: Self { Self(listed: "minimal") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.UpstageSolarMini4 {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `minimal` effort.
+    public static var minimal: Self { Self(listed: "minimal") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.UpstageSolarPro4Contributor {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
 
