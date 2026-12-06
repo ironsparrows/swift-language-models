@@ -34,7 +34,7 @@
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2024-04-01",
+      "knowledgeCutoff" : "2024-06-01",
       "outputModalities" : [
         "text"
       ],
@@ -64,7 +64,7 @@
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2024-04-01",
+      "knowledgeCutoff" : "2024-06-01",
       "outputModalities" : [
         "text"
       ],
@@ -94,7 +94,7 @@
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2024-04-01",
+      "knowledgeCutoff" : "2024-06-01",
       "outputModalities" : [
         "text"
       ],
@@ -124,7 +124,7 @@
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2024-04-01",
+      "knowledgeCutoff" : "2024-06-01",
       "outputModalities" : [
         "text"
       ],
@@ -154,7 +154,7 @@
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2023-09-01",
+      "knowledgeCutoff" : "2023-10-01",
       "outputModalities" : [
         "text"
       ],
@@ -183,7 +183,7 @@
         "image",
         "text"
       ],
-      "knowledgeCutoff" : "2023-09-01",
+      "knowledgeCutoff" : "2023-10-01",
       "outputModalities" : [
         "text"
       ],
@@ -212,7 +212,7 @@
         "image",
         "text"
       ],
-      "knowledgeCutoff" : "2023-09-01",
+      "knowledgeCutoff" : "2023-10-01",
       "outputModalities" : [
         "text"
       ],
@@ -242,7 +242,7 @@
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2023-09-01",
+      "knowledgeCutoff" : "2023-10-01",
       "outputModalities" : [
         "text"
       ],
@@ -272,7 +272,7 @@
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2023-09-01",
+      "knowledgeCutoff" : "2023-10-01",
       "outputModalities" : [
         "text"
       ],
@@ -1619,7 +1619,7 @@
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2024-05-01",
+      "knowledgeCutoff" : "2024-06-01",
       "outputModalities" : [
         "text"
       ],
@@ -1650,7 +1650,7 @@
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2024-05-01",
+      "knowledgeCutoff" : "2024-06-01",
       "outputModalities" : [
         "text"
       ],
