@@ -47,6 +47,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { [] }
     }
 
+    /// Amazon Ergo (TEE)
+    public enum AmazonErgo1_0Tee: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
     /// Amazon: Nova 2 Lite
     public enum AmazonNova2LiteV1: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -195,6 +201,12 @@ public enum OpenRouterCatalog {
     public enum AnthropicClaudeSonnet5_5: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
+    }
+
+    /// Baidu: ERNIE-5.5-Flash-Preview
+    public enum BaiduErnie5_5FlashPreview: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["high", "medium", "low", "none"] }
     }
 
     /// Baidu: ERNIE-5.5-Flash-Preview (free)
@@ -551,6 +563,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["high", "minimal", "none"] }
     }
 
+    /// Google: Nano Banana 3
+    public enum GoogleGeminiNanoBanana3: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["high", "minimal", "none"] }
+    }
+
     /// Google: Gemini Omni 1.1 Flash
     public enum GoogleGeminiOmni1_1Flash: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -599,6 +617,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { [] }
     }
 
+    /// Google: Gemma 4 26B A4B (TEE)
+    public enum GoogleGemma4_26bA4bItTee: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
     /// Google: Gemma 4 31B
     public enum GoogleGemma4_31bIt: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -607,6 +631,12 @@ public enum OpenRouterCatalog {
 
     /// Google: Gemma 4 31B (free)
     public enum GoogleGemma4_31bItFree: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
+    /// Google: Gemma 4 31B (TEE)
+    public enum GoogleGemma4_31bItTee: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { [] }
     }
@@ -793,6 +823,12 @@ public enum OpenRouterCatalog {
 
     /// Meta: Muse Ember
     public enum MetaMuseEmber: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low", "minimal"] }
+    }
+
+    /// Meta: Muse Ember 1.1 (free)
+    public enum MetaMuseEmber1_1Free: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low", "minimal"] }
     }
@@ -1511,6 +1547,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
     }
 
+    /// OpenAI: GPT-6.3 Astra
+    public enum OpenaiGpt6_3Astra: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low"] }
+    }
+
     /// OpenAI: GPT Audio
     public enum OpenaiGptAudio: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -1799,6 +1841,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { [] }
     }
 
+    /// Qwen: Qwen3.5-27B (TEE)
+    public enum QwenQwen3_5_27bTee: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
     /// Qwen: Qwen3.5-35B-A3B
     public enum QwenQwen3_5_35bA3b: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -1837,6 +1885,12 @@ public enum OpenRouterCatalog {
 
     /// Qwen: Qwen3.6 27B
     public enum QwenQwen3_6_27b: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
+    /// Qwen: Qwen3.6 27B (TEE)
+    public enum QwenQwen3_6_27bTee: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { [] }
     }
@@ -1889,6 +1943,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["xhigh", "medium", "low", "none"] }
     }
 
+    /// Qwen: Qwen3.8 27B (TEE)
+    public enum QwenQwen3_8_27bTee: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["xhigh", "medium", "low", "none"] }
+    }
+
     /// Qwen: Qwen3.8 Flash
     public enum QwenQwen3_8Flash: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -1915,6 +1975,12 @@ public enum OpenRouterCatalog {
 
     /// Qwen: Qwen4 35B A3B
     public enum QwenQwen4_35bA3b: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["xhigh", "high", "low", "none"] }
+    }
+
+    /// Qwen: Qwen4 35B A3B (TEE)
+    public enum QwenQwen4_35bA3bTee: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { ["xhigh", "high", "low", "none"] }
     }
@@ -2153,6 +2219,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["max", "high", "medium", "low", "minimal", "none"] }
     }
 
+    /// Thinking Machines: Inkling 2 Mini (TEE)
+    public enum ThinkingmachinesInkling2MiniTee: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "medium", "low", "minimal", "none"] }
+    }
+
     /// Thinking Machines: Inkling 2 Small
     public enum ThinkingmachinesInkling2Small: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -2377,6 +2449,12 @@ public enum OpenRouterCatalog {
 
     /// Z.ai: GLM 5.1
     public enum ZAiGlm5_1: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
+    /// Z.ai: GLM 5.1 (TEE)
+    public enum ZAiGlm5_1Tee: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { [] }
     }
@@ -2884,6 +2962,20 @@ extension Efforts.Of where Tag == OpenRouterCatalog.AnthropicClaudeSonnet5_5 {
     public static var low: Self { Self(listed: "low") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.BaiduErnie5_5FlashPreview {
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.BaiduErnie5_5FlashPreviewFree {
     /// The `high` effort.
     public static var high: Self { Self(listed: "high") }
@@ -3311,6 +3403,17 @@ extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGeminiNanoBanana2_1 {
     public static var off: Self { Self(listed: "none") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGeminiNanoBanana3 {
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `minimal` effort.
+    public static var minimal: Self { Self(listed: "minimal") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGeminiOmni1_1Flash {
     /// The `high` effort.
     public static var high: Self { Self(listed: "high") }
@@ -3339,6 +3442,26 @@ extension Efforts.Of where Tag == OpenRouterCatalog.IbmGraniteGranite4_2_8b {
 }
 
 extension Efforts.Of where Tag == OpenRouterCatalog.MetaMuseEmber {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `minimal` effort.
+    public static var minimal: Self { Self(listed: "minimal") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.MetaMuseEmber1_1Free {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
 
@@ -4302,6 +4425,23 @@ extension Efforts.Of where Tag == OpenRouterCatalog.OpenaiGpt6_2SolPro {
     public static var low: Self { Self(listed: "low") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.OpenaiGpt6_3Astra {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.OpenaiGptOss120b {
     /// The `high` effort.
     public static var high: Self { Self(listed: "high") }
@@ -4423,6 +4563,20 @@ extension Efforts.Of where Tag == OpenRouterCatalog.QwenQwen3_8_27b {
     public static var off: Self { Self(listed: "none") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.QwenQwen3_8_27bTee {
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.QwenQwen3_8Max0902 {
     /// The `xhigh` effort.
     public static var xhigh: Self { Self(listed: "xhigh") }
@@ -4458,6 +4612,20 @@ extension Efforts.Of where Tag == OpenRouterCatalog.QwenQwen3_8MaxPrime {
 }
 
 extension Efforts.Of where Tag == OpenRouterCatalog.QwenQwen4_35bA3b {
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.QwenQwen4_35bA3bTee {
     /// The `xhigh` effort.
     public static var xhigh: Self { Self(listed: "xhigh") }
 
@@ -4686,6 +4854,26 @@ extension Efforts.Of where Tag == OpenRouterCatalog.ThinkingmachinesInkling {
 }
 
 extension Efforts.Of where Tag == OpenRouterCatalog.ThinkingmachinesInkling2Mini {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `minimal` effort.
+    public static var minimal: Self { Self(listed: "minimal") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.ThinkingmachinesInkling2MiniTee {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
 

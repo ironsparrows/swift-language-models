@@ -3,6 +3,9 @@
 import LanguageModels
 
 extension OpenAIInputModality {
+    /// The `audio` input kind.
+    public static let audio: Self = "audio"
+
     /// The `image` input kind.
     public static let image: Self = "image"
 

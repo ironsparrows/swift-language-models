@@ -14,6 +14,7 @@
     "models[].cost.context_over_200k.input",
     "models[].cost.context_over_200k.output",
     "models[].cost.input",
+    "models[].cost.input_audio",
     "models[].cost.output",
     "models[].cost.tiers[].cache_read",
     "models[].cost.tiers[].cache_write",
@@ -25,6 +26,7 @@
     "models[].experimental.modes.fast.cost.cache_read",
     "models[].experimental.modes.fast.cost.cache_write",
     "models[].experimental.modes.fast.cost.input",
+    "models[].experimental.modes.fast.cost.input_audio",
     "models[].experimental.modes.fast.cost.output",
     "models[].experimental.modes.fast.provider.body.service_tier",
     "models[].experimental.modes.flex.cost.cache_read",
@@ -71,6 +73,7 @@
       "xhigh"
     ],
     "models[].modalities.input[]" : [
+      "audio",
       "image",
       "pdf",
       "text"
@@ -84,7 +87,6 @@
       "low",
       "max",
       "medium",
-      "minimal",
       "none",
       "xhigh"
     ],

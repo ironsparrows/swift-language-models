@@ -294,248 +294,6 @@
     {
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 400000,
-      "displayName" : "GPT-5",
-      "expirationDate" : "2026-12-11",
-      "id" : "gpt-5",
-      "inputModalities" : [
-        "image",
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-09-30",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "releasedAt" : 1754425777,
-      "supportedParameters" : [
-        "max_output_tokens",
-        "parallel_tool_calls",
-        "reasoning",
-        "structured_outputs",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 400000,
-      "displayName" : "GPT-5 (2025-08-07)",
-      "expirationDate" : "2026-12-11",
-      "id" : "gpt-5-2025-08-07",
-      "inputModalities" : [
-        "image",
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-09-30",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "releasedAt" : 1754075360,
-      "supportedParameters" : [
-        "max_output_tokens",
-        "parallel_tool_calls",
-        "reasoning",
-        "structured_outputs",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 400000,
-      "displayName" : "GPT-5 Mini",
-      "expirationDate" : "2026-12-11",
-      "id" : "gpt-5-mini",
-      "inputModalities" : [
-        "image",
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-05-30",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "releasedAt" : 1754425928,
-      "supportedParameters" : [
-        "max_output_tokens",
-        "parallel_tool_calls",
-        "reasoning",
-        "structured_outputs",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 400000,
-      "displayName" : "GPT-5 Mini (2025-08-07)",
-      "expirationDate" : "2026-12-11",
-      "id" : "gpt-5-mini-2025-08-07",
-      "inputModalities" : [
-        "image",
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-05-30",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "releasedAt" : 1754425867,
-      "supportedParameters" : [
-        "max_output_tokens",
-        "parallel_tool_calls",
-        "reasoning",
-        "structured_outputs",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 400000,
-      "displayName" : "GPT-5 Nano",
-      "expirationDate" : "2026-12-11",
-      "id" : "gpt-5-nano",
-      "inputModalities" : [
-        "image",
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-05-30",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "releasedAt" : 1754426384,
-      "supportedParameters" : [
-        "max_output_tokens",
-        "parallel_tool_calls",
-        "reasoning",
-        "structured_outputs",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 400000,
-      "displayName" : "GPT-5 Nano (2025-08-07)",
-      "expirationDate" : "2026-12-11",
-      "id" : "gpt-5-nano-2025-08-07",
-      "inputModalities" : [
-        "image",
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-05-30",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "releasedAt" : 1754426303,
-      "supportedParameters" : [
-        "max_output_tokens",
-        "parallel_tool_calls",
-        "reasoning",
-        "structured_outputs",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 400000,
-      "displayName" : "GPT-5 Pro",
-      "expirationDate" : "2026-12-11",
-      "id" : "gpt-5-pro",
-      "inputModalities" : [
-        "image",
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-09-30",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "high"
-      ],
-      "releasedAt" : 1759469822,
-      "supportedParameters" : [
-        "max_output_tokens",
-        "parallel_tool_calls",
-        "reasoning",
-        "structured_outputs",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 400000,
-      "displayName" : "GPT-5 Pro (2025-10-06)",
-      "expirationDate" : "2026-12-11",
-      "id" : "gpt-5-pro-2025-10-06",
-      "inputModalities" : [
-        "image",
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-09-30",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "high"
-      ],
-      "releasedAt" : 1759469707,
-      "supportedParameters" : [
-        "max_output_tokens",
-        "parallel_tool_calls",
-        "reasoning",
-        "structured_outputs",
-        "tool_choice",
-        "tools"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 400000,
       "displayName" : "GPT-5.1",
       "expirationDate" : "2027-04-01",
       "id" : "gpt-5.1",
@@ -1349,6 +1107,41 @@
     {
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1050000,
+      "displayName" : "GPT-6 Luna Healthcare",
+      "id" : "gpt-6-luna-healthcare",
+      "inputModalities" : [
+        "image",
+        "pdf",
+        "text"
+      ],
+      "knowledgeCutoff" : "2026-05-18",
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "onByDefault",
+      "reasoningEfforts" : [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "none"
+      ],
+      "releasedAt" : 1795119471,
+      "supportedParameters" : [
+        "max_output_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1050000,
       "displayName" : "GPT-6 Sol",
       "id" : "gpt-6-sol",
       "inputModalities" : [
@@ -1469,6 +1262,41 @@
         "none"
       ],
       "releasedAt" : 1791908780,
+      "supportedParameters" : [
+        "max_output_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1050000,
+      "displayName" : "GPT-6.1 Terra Healthcare",
+      "id" : "gpt-6.1-terra-healthcare",
+      "inputModalities" : [
+        "image",
+        "pdf",
+        "text"
+      ],
+      "knowledgeCutoff" : "2026-06-01",
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "onByDefault",
+      "reasoningEfforts" : [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "none"
+      ],
+      "releasedAt" : 1795119466,
       "supportedParameters" : [
         "max_output_tokens",
         "parallel_tool_calls",
@@ -1610,26 +1438,28 @@
     },
     {
       "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 200000,
-      "displayName" : "o3",
-      "expirationDate" : "2026-12-11",
-      "id" : "o3",
+      "contextSize" : 1050000,
+      "displayName" : "GPT-6.3 Astra",
+      "id" : "gpt-6.3-astra",
       "inputModalities" : [
+        "audio",
         "image",
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2024-06-01",
+      "knowledgeCutoff" : "2026-05-18",
       "outputModalities" : [
         "text"
       ],
       "reasoning" : "mandatory",
       "reasoningEfforts" : [
+        "max",
+        "xhigh",
         "high",
         "medium",
         "low"
       ],
-      "releasedAt" : 1744225308,
+      "releasedAt" : 1796595975,
       "supportedParameters" : [
         "max_output_tokens",
         "parallel_tool_calls",
@@ -1641,26 +1471,28 @@
     },
     {
       "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 200000,
-      "displayName" : "o3 (2025-04-16)",
-      "expirationDate" : "2026-12-11",
-      "id" : "o3-2025-04-16",
+      "contextSize" : 1050000,
+      "displayName" : "GPT-6.3 Astra Healthcare",
+      "id" : "gpt-6.3-astra-healthcare",
       "inputModalities" : [
+        "audio",
         "image",
         "pdf",
         "text"
       ],
-      "knowledgeCutoff" : "2024-06-01",
+      "knowledgeCutoff" : "2026-05-18",
       "outputModalities" : [
         "text"
       ],
       "reasoning" : "mandatory",
       "reasoningEfforts" : [
+        "max",
+        "xhigh",
         "high",
         "medium",
         "low"
       ],
-      "releasedAt" : 1744133301,
+      "releasedAt" : 1796440342,
       "supportedParameters" : [
         "max_output_tokens",
         "parallel_tool_calls",
@@ -1672,11 +1504,347 @@
     }
   ],
   "removed" : [
-
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 400000,
+        "displayName" : "GPT-5",
+        "expirationDate" : "2026-12-11",
+        "id" : "gpt-5",
+        "inputModalities" : [
+          "image",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-09-30",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "releasedAt" : 1754425777,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 400000,
+        "displayName" : "GPT-5 (2025-08-07)",
+        "expirationDate" : "2026-12-11",
+        "id" : "gpt-5-2025-08-07",
+        "inputModalities" : [
+          "image",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-09-30",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "releasedAt" : 1754075360,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 400000,
+        "displayName" : "GPT-5 Mini",
+        "expirationDate" : "2026-12-11",
+        "id" : "gpt-5-mini",
+        "inputModalities" : [
+          "image",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-05-30",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "releasedAt" : 1754425928,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 400000,
+        "displayName" : "GPT-5 Mini (2025-08-07)",
+        "expirationDate" : "2026-12-11",
+        "id" : "gpt-5-mini-2025-08-07",
+        "inputModalities" : [
+          "image",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-05-30",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "releasedAt" : 1754425867,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 400000,
+        "displayName" : "GPT-5 Nano",
+        "expirationDate" : "2026-12-11",
+        "id" : "gpt-5-nano",
+        "inputModalities" : [
+          "image",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-05-30",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "releasedAt" : 1754426384,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 400000,
+        "displayName" : "GPT-5 Nano (2025-08-07)",
+        "expirationDate" : "2026-12-11",
+        "id" : "gpt-5-nano-2025-08-07",
+        "inputModalities" : [
+          "image",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-05-30",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "releasedAt" : 1754426303,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 400000,
+        "displayName" : "GPT-5 Pro",
+        "expirationDate" : "2026-12-11",
+        "id" : "gpt-5-pro",
+        "inputModalities" : [
+          "image",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-09-30",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high"
+        ],
+        "releasedAt" : 1759469822,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 400000,
+        "displayName" : "GPT-5 Pro (2025-10-06)",
+        "expirationDate" : "2026-12-11",
+        "id" : "gpt-5-pro-2025-10-06",
+        "inputModalities" : [
+          "image",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-09-30",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high"
+        ],
+        "releasedAt" : 1759469707,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 200000,
+        "displayName" : "o3",
+        "expirationDate" : "2026-12-11",
+        "id" : "o3",
+        "inputModalities" : [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-06-01",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high",
+          "medium",
+          "low"
+        ],
+        "releasedAt" : 1744225308,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 200000,
+        "displayName" : "o3 (2025-04-16)",
+        "expirationDate" : "2026-12-11",
+        "id" : "o3-2025-04-16",
+        "inputModalities" : [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-06-01",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "high",
+          "medium",
+          "low"
+        ],
+        "releasedAt" : 1744133301,
+        "supportedParameters" : [
+          "max_output_tokens",
+          "parallel_tool_calls",
+          "reasoning",
+          "structured_outputs",
+          "tool_choice",
+          "tools"
+        ]
+      },
+      "removedOn" : "2026-12-13"
+    }
   ],
   "source" : "openai",
   "vocabularies" : {
     "inputModalities" : [
+      {
+        "word" : "audio"
+      },
       {
         "word" : "image"
       },
