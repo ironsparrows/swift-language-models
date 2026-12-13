@@ -178,10 +178,8 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt4oMini2024_07_
 
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5> {
     /// GPT-5
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var gpt5: Self { gpt5Entry }
-
-    fileprivate static var gpt5Entry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var gpt5: Self {
         Self(
             id: "gpt-5",
             displayName: "GPT-5",
@@ -199,10 +197,8 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5> {
 
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5_2025_08_07> {
     /// GPT-5 (2025-08-07)
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var gpt5_2025_08_07: Self { gpt5_2025_08_07Entry }
-
-    fileprivate static var gpt5_2025_08_07Entry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var gpt5_2025_08_07: Self {
         Self(
             id: "gpt-5-2025-08-07",
             displayName: "GPT-5 (2025-08-07)",
@@ -220,10 +216,8 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5_2025_08_07> 
 
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Mini> {
     /// GPT-5 Mini
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var gpt5Mini: Self { gpt5MiniEntry }
-
-    fileprivate static var gpt5MiniEntry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var gpt5Mini: Self {
         Self(
             id: "gpt-5-mini",
             displayName: "GPT-5 Mini",
@@ -241,10 +235,8 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Mini> {
 
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Mini2025_08_07> {
     /// GPT-5 Mini (2025-08-07)
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var gpt5Mini2025_08_07: Self { gpt5Mini2025_08_07Entry }
-
-    fileprivate static var gpt5Mini2025_08_07Entry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var gpt5Mini2025_08_07: Self {
         Self(
             id: "gpt-5-mini-2025-08-07",
             displayName: "GPT-5 Mini (2025-08-07)",
@@ -262,10 +254,8 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Mini2025_08_0
 
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Nano> {
     /// GPT-5 Nano
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var gpt5Nano: Self { gpt5NanoEntry }
-
-    fileprivate static var gpt5NanoEntry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var gpt5Nano: Self {
         Self(
             id: "gpt-5-nano",
             displayName: "GPT-5 Nano",
@@ -283,10 +273,8 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Nano> {
 
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Nano2025_08_07> {
     /// GPT-5 Nano (2025-08-07)
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var gpt5Nano2025_08_07: Self { gpt5Nano2025_08_07Entry }
-
-    fileprivate static var gpt5Nano2025_08_07Entry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var gpt5Nano2025_08_07: Self {
         Self(
             id: "gpt-5-nano-2025-08-07",
             displayName: "GPT-5 Nano (2025-08-07)",
@@ -304,10 +292,8 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Nano2025_08_0
 
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Pro> {
     /// GPT-5 Pro
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var gpt5Pro: Self { gpt5ProEntry }
-
-    fileprivate static var gpt5ProEntry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var gpt5Pro: Self {
         Self(
             id: "gpt-5-pro",
             displayName: "GPT-5 Pro",
@@ -325,10 +311,8 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Pro> {
 
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt5Pro2025_10_06> {
     /// GPT-5 Pro (2025-10-06)
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var gpt5Pro2025_10_06: Self { gpt5Pro2025_10_06Entry }
-
-    fileprivate static var gpt5Pro2025_10_06Entry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var gpt5Pro2025_10_06: Self {
         Self(
             id: "gpt-5-pro-2025-10-06",
             displayName: "GPT-5 Pro (2025-10-06)",
@@ -942,6 +926,32 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6Luna> {
     }
 }
 
+extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6LunaHealthcare> {
+    /// GPT-6 Luna Healthcare
+    public static var gpt6LunaHealthcare: Self {
+        Self(
+            id: "gpt-6-luna-healthcare",
+            displayName: "GPT-6 Luna Healthcare",
+            releaseDate: Date(timeIntervalSince1970: 1_795_119_471),
+            knowledgeCutoff: Date(timeIntervalSince1970: 1_779_062_400),
+            contextSize: 1_050_000,
+            inputModalities: [.image, .pdf, .text],
+            supportedParameters: [
+                .maxOutputTokens,
+                .parallelToolCalls,
+                .reasoning,
+                .structuredOutputs,
+                .temperature,
+                .toolChoice,
+                .tools,
+                .topP,
+            ],
+            reasoning: .onByDefault,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low, .off]
+        )
+    }
+}
+
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6Sol> {
     /// GPT-6 Sol
     public static var gpt6Sol: Self {
@@ -1009,6 +1019,32 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_1Terra> {
             id: "gpt-6.1-terra",
             displayName: "GPT-6.1 Terra",
             releaseDate: Date(timeIntervalSince1970: 1_791_908_780),
+            knowledgeCutoff: Date(timeIntervalSince1970: 1_780_272_000),
+            contextSize: 1_050_000,
+            inputModalities: [.image, .pdf, .text],
+            supportedParameters: [
+                .maxOutputTokens,
+                .parallelToolCalls,
+                .reasoning,
+                .structuredOutputs,
+                .temperature,
+                .toolChoice,
+                .tools,
+                .topP,
+            ],
+            reasoning: .onByDefault,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low, .off]
+        )
+    }
+}
+
+extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_1TerraHealthcare> {
+    /// GPT-6.1 Terra Healthcare
+    public static var gpt6_1TerraHealthcare: Self {
+        Self(
+            id: "gpt-6.1-terra-healthcare",
+            displayName: "GPT-6.1 Terra Healthcare",
+            releaseDate: Date(timeIntervalSince1970: 1_795_119_466),
             knowledgeCutoff: Date(timeIntervalSince1970: 1_780_272_000),
             contextSize: 1_050_000,
             inputModalities: [.image, .pdf, .text],
@@ -1096,12 +1132,44 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_2SolHealthca
     }
 }
 
+extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_3Astra> {
+    /// GPT-6.3 Astra
+    public static var gpt6_3Astra: Self {
+        Self(
+            id: "gpt-6.3-astra",
+            displayName: "GPT-6.3 Astra",
+            releaseDate: Date(timeIntervalSince1970: 1_796_595_975),
+            knowledgeCutoff: Date(timeIntervalSince1970: 1_779_062_400),
+            contextSize: 1_050_000,
+            inputModalities: [.audio, .image, .pdf, .text],
+            supportedParameters: [.maxOutputTokens, .parallelToolCalls, .reasoning, .structuredOutputs, .toolChoice, .tools],
+            reasoning: .mandatory,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low]
+        )
+    }
+}
+
+extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.Gpt6_3AstraHealthcare> {
+    /// GPT-6.3 Astra Healthcare
+    public static var gpt6_3AstraHealthcare: Self {
+        Self(
+            id: "gpt-6.3-astra-healthcare",
+            displayName: "GPT-6.3 Astra Healthcare",
+            releaseDate: Date(timeIntervalSince1970: 1_796_440_342),
+            knowledgeCutoff: Date(timeIntervalSince1970: 1_779_062_400),
+            contextSize: 1_050_000,
+            inputModalities: [.audio, .image, .pdf, .text],
+            supportedParameters: [.maxOutputTokens, .parallelToolCalls, .reasoning, .structuredOutputs, .toolChoice, .tools],
+            reasoning: .mandatory,
+            reasoningEfforts: [.max, .xhigh, .high, .medium, .low]
+        )
+    }
+}
+
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.O3> {
     /// o3
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var o3: Self { o3Entry }
-
-    fileprivate static var o3Entry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var o3: Self {
         Self(
             id: "o3",
             displayName: "o3",
@@ -1119,10 +1187,8 @@ extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.O3> {
 
 extension OpenAIModel where Effort == Efforts.Of<OpenAICatalog.O3_2025_04_16> {
     /// o3 (2025-04-16)
-    @available(*, deprecated, message: "OpenAI retires this model on 2026-12-11")
-    public static var o3_2025_04_16: Self { o3_2025_04_16Entry }
-
-    fileprivate static var o3_2025_04_16Entry: Self {
+    @available(*, deprecated, message: "Removed from OpenAI on 2026-12-13")
+    public static var o3_2025_04_16: Self {
         Self(
             id: "o3-2025-04-16",
             displayName: "o3 (2025-04-16)",
@@ -1163,22 +1229,6 @@ extension OpenAIModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenAIModel<_>.gpt4oMiniEntry)
         case "gpt-4o-mini-2024-07-18":
             self.init(OpenAIModel<_>.gpt4oMini2024_07_18Entry)
-        case "gpt-5":
-            self.init(OpenAIModel<_>.gpt5Entry)
-        case "gpt-5-2025-08-07":
-            self.init(OpenAIModel<_>.gpt5_2025_08_07Entry)
-        case "gpt-5-mini":
-            self.init(OpenAIModel<_>.gpt5MiniEntry)
-        case "gpt-5-mini-2025-08-07":
-            self.init(OpenAIModel<_>.gpt5Mini2025_08_07Entry)
-        case "gpt-5-nano":
-            self.init(OpenAIModel<_>.gpt5NanoEntry)
-        case "gpt-5-nano-2025-08-07":
-            self.init(OpenAIModel<_>.gpt5Nano2025_08_07Entry)
-        case "gpt-5-pro":
-            self.init(OpenAIModel<_>.gpt5ProEntry)
-        case "gpt-5-pro-2025-10-06":
-            self.init(OpenAIModel<_>.gpt5Pro2025_10_06Entry)
         case "gpt-5.1":
             self.init(OpenAIModel<_>.gpt5_1Entry)
         case "gpt-5.1-2025-11-13":
@@ -1229,6 +1279,8 @@ extension OpenAIModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenAIModel<_>.gpt6AstraHealthcare)
         case "gpt-6-luna":
             self.init(OpenAIModel<_>.gpt6Luna)
+        case "gpt-6-luna-healthcare":
+            self.init(OpenAIModel<_>.gpt6LunaHealthcare)
         case "gpt-6-sol":
             self.init(OpenAIModel<_>.gpt6Sol)
         case "gpt-6.1-sol":
@@ -1237,6 +1289,8 @@ extension OpenAIModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenAIModel<_>.gpt6_1SolHealthcare)
         case "gpt-6.1-terra":
             self.init(OpenAIModel<_>.gpt6_1Terra)
+        case "gpt-6.1-terra-healthcare":
+            self.init(OpenAIModel<_>.gpt6_1TerraHealthcare)
         case "gpt-6.2-astra":
             self.init(OpenAIModel<_>.gpt6_2Astra)
         case "gpt-6.2-astra-healthcare":
@@ -1245,10 +1299,10 @@ extension OpenAIModel where Effort == ContextOptions.ReasoningLevel {
             self.init(OpenAIModel<_>.gpt6_2Sol)
         case "gpt-6.2-sol-healthcare":
             self.init(OpenAIModel<_>.gpt6_2SolHealthcare)
-        case "o3":
-            self.init(OpenAIModel<_>.o3Entry)
-        case "o3-2025-04-16":
-            self.init(OpenAIModel<_>.o3_2025_04_16Entry)
+        case "gpt-6.3-astra":
+            self.init(OpenAIModel<_>.gpt6_3Astra)
+        case "gpt-6.3-astra-healthcare":
+            self.init(OpenAIModel<_>.gpt6_3AstraHealthcare)
         default:
             return nil
         }
@@ -1277,14 +1331,6 @@ private let openAICatalogModels: [OpenModel] = [
     OpenModel(OpenAIModel<_>.gpt4o2024_11_20Entry),
     OpenModel(OpenAIModel<_>.gpt4oMiniEntry),
     OpenModel(OpenAIModel<_>.gpt4oMini2024_07_18Entry),
-    OpenModel(OpenAIModel<_>.gpt5Entry),
-    OpenModel(OpenAIModel<_>.gpt5_2025_08_07Entry),
-    OpenModel(OpenAIModel<_>.gpt5MiniEntry),
-    OpenModel(OpenAIModel<_>.gpt5Mini2025_08_07Entry),
-    OpenModel(OpenAIModel<_>.gpt5NanoEntry),
-    OpenModel(OpenAIModel<_>.gpt5Nano2025_08_07Entry),
-    OpenModel(OpenAIModel<_>.gpt5ProEntry),
-    OpenModel(OpenAIModel<_>.gpt5Pro2025_10_06Entry),
     OpenModel(OpenAIModel<_>.gpt5_1Entry),
     OpenModel(OpenAIModel<_>.gpt5_1_2025_11_13Entry),
     OpenModel(OpenAIModel<_>.gpt5_2),
@@ -1310,14 +1356,16 @@ private let openAICatalogModels: [OpenModel] = [
     OpenModel(OpenAIModel<_>.gpt6Astra),
     OpenModel(OpenAIModel<_>.gpt6AstraHealthcare),
     OpenModel(OpenAIModel<_>.gpt6Luna),
+    OpenModel(OpenAIModel<_>.gpt6LunaHealthcare),
     OpenModel(OpenAIModel<_>.gpt6Sol),
     OpenModel(OpenAIModel<_>.gpt6_1Sol),
     OpenModel(OpenAIModel<_>.gpt6_1SolHealthcare),
     OpenModel(OpenAIModel<_>.gpt6_1Terra),
+    OpenModel(OpenAIModel<_>.gpt6_1TerraHealthcare),
     OpenModel(OpenAIModel<_>.gpt6_2Astra),
     OpenModel(OpenAIModel<_>.gpt6_2AstraHealthcare),
     OpenModel(OpenAIModel<_>.gpt6_2Sol),
     OpenModel(OpenAIModel<_>.gpt6_2SolHealthcare),
-    OpenModel(OpenAIModel<_>.o3Entry),
-    OpenModel(OpenAIModel<_>.o3_2025_04_16Entry),
+    OpenModel(OpenAIModel<_>.gpt6_3Astra),
+    OpenModel(OpenAIModel<_>.gpt6_3AstraHealthcare),
 ]

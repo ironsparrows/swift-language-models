@@ -5,5 +5,16 @@ import LanguageModels
 
 extension ModelRemovals {
     /// The models OpenAI stopped listing, which its catalog keeps as deprecated members.
-    static let openAI = ModelRemovals([:])
+    static let openAI = ModelRemovals([
+        "gpt-5": Date(timeIntervalSince1970: 1_797_120_000),
+        "gpt-5-2025-08-07": Date(timeIntervalSince1970: 1_797_120_000),
+        "gpt-5-mini": Date(timeIntervalSince1970: 1_797_120_000),
+        "gpt-5-mini-2025-08-07": Date(timeIntervalSince1970: 1_797_120_000),
+        "gpt-5-nano": Date(timeIntervalSince1970: 1_797_120_000),
+        "gpt-5-nano-2025-08-07": Date(timeIntervalSince1970: 1_797_120_000),
+        "gpt-5-pro": Date(timeIntervalSince1970: 1_797_120_000),
+        "gpt-5-pro-2025-10-06": Date(timeIntervalSince1970: 1_797_120_000),
+        "o3": Date(timeIntervalSince1970: 1_797_120_000),
+        "o3-2025-04-16": Date(timeIntervalSince1970: 1_797_120_000),
+    ])
 }
