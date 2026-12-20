@@ -395,6 +395,18 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["max", "high", "low", "none"] }
     }
 
+    /// DeepSeek: DeepSeek V4.1 Flash 1214
+    public enum DeepseekDeepseekV4_1Flash1214: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low", "none"] }
+    }
+
+    /// DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)
+    public enum DeepseekDeepseekV4_1Flash1214Tee: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low", "none"] }
+    }
+
     /// Dots Studio: Dots3-Note Preview (free)
     public enum DotsStudioDots3NotePreviewFree: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -557,6 +569,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["xhigh", "high", "medium", "low"] }
     }
 
+    /// Google: Gemini Helium
+    public enum GoogleGeminiHelium: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["xhigh", "high", "medium", "low", "minimal"] }
+    }
+
     /// Google: Nano Banana 2.1
     public enum GoogleGeminiNanoBanana2_1: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -653,6 +671,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { [] }
     }
 
+    /// Google: Lyria 4
+    public enum GoogleLyria4: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
     /// MythoMax 13B
     public enum GrypheMythomaxL2_13b: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -721,6 +745,12 @@ public enum OpenRouterCatalog {
 
     /// Inference.net: Schematron V2 Turbo
     public enum InferenceNetSchematronV2Turbo: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
+    /// MagicPath: Juice 1
+    public enum JuiceJuice1: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { [] }
     }
@@ -827,10 +857,22 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low", "minimal"] }
     }
 
+    /// Meta: Muse Ember 1.1
+    public enum MetaMuseEmber1_1: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low", "minimal"] }
+    }
+
     /// Meta: Muse Ember 1.1 (free)
     public enum MetaMuseEmber1_1Free: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { ["max", "xhigh", "high", "medium", "low", "minimal"] }
+    }
+
+    /// Meta: Muse Glimmer 1.5
+    public enum MetaMuseGlimmer1_5: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["xhigh", "high", "medium", "low"] }
     }
 
     /// Meta: Muse Glimmer 30B
@@ -951,6 +993,18 @@ public enum OpenRouterCatalog {
     public enum MistralaiMinistral8b2512: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { [] }
+    }
+
+    /// Mistral: Mistral 5 Flash
+    public enum MistralaiMistral5Flash: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low"] }
+    }
+
+    /// Mistral: Mistral 5 Nano
+    public enum MistralaiMistral5Nano: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low"] }
     }
 
     /// Mistral Large
@@ -1109,6 +1163,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["max", "high", "low", "none"] }
     }
 
+    /// MoonshotAI: Kimi K3 (TEE)
+    public enum MoonshotaiKimiK3Tee: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low", "none"] }
+    }
+
     /// Morph: Morph V3 Fast
     public enum MorphMorphV3Fast: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -1123,6 +1183,12 @@ public enum OpenRouterCatalog {
 
     /// Motif Technologies: Motif 3
     public enum MotifTechnologiesMotif3: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
+    /// Nex AGI: Nex-IC
+    public enum NexAgiNexIc: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { [] }
     }
@@ -1697,6 +1763,18 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { [] }
     }
 
+    /// Prime Intellect: INTELLECT-4
+    public enum PrimeIntellectIntellect4: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low"] }
+    }
+
+    /// Prime Intellect: INTELLECT-4 (free)
+    public enum PrimeIntellectIntellect4Free: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low"] }
+    }
+
     /// PrismML: Ternary Bonsai 2 27B
     public enum PrismMlTernaryBonsai2_27b: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -2089,6 +2167,12 @@ public enum OpenRouterCatalog {
 
     /// ScaleDown: Summarize
     public enum ScaledownSummarize: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { [] }
+    }
+
+    /// ScaleDown: Toolcall Fast (free)
+    public enum ScaledownToolcallFastFree: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { [] }
     }
@@ -2501,6 +2585,12 @@ public enum OpenRouterCatalog {
         public static var efforts: [String] { ["max", "high", "low"] }
     }
 
+    /// Z.ai: GLM 5.3 (free)
+    public enum ZAiGlm5_3Free: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low"] }
+    }
+
     /// Z.ai: GLM 5.4
     public enum ZAiGlm5_4: Efforts.List {
         /// The levels the model accepts, highest first.
@@ -2570,7 +2660,13 @@ public enum OpenRouterCatalog {
     /// Google: Gemini Flash Latest
     public enum GoogleGeminiFlashLatest: Efforts.List {
         /// The levels the model accepts, highest first.
-        public static var efforts: [String] { ["xhigh", "high", "medium", "low"] }
+        public static var efforts: [String] { ["xhigh", "high", "medium", "low", "minimal"] }
+    }
+
+    /// Google: Gemini Helium Latest
+    public enum GoogleGeminiHeliumLatest: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["xhigh", "high", "medium", "low", "minimal"] }
     }
 
     /// Google: Gemini Hydrogen Latest
@@ -2593,6 +2689,12 @@ public enum OpenRouterCatalog {
 
     /// MoonshotAI: Kimi Latest
     public enum MoonshotaiKimiLatest: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low", "none"] }
+    }
+
+    /// MoonshotAI: Kimi Latest (TEE)
+    public enum MoonshotaiKimiLatestTee: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { ["max", "high", "low", "none"] }
     }
@@ -2665,6 +2767,12 @@ public enum OpenRouterCatalog {
 
     /// Z.ai: GLM Latest
     public enum ZAiGlmLatest: Efforts.List {
+        /// The levels the model accepts, highest first.
+        public static var efforts: [String] { ["max", "high", "low"] }
+    }
+
+    /// Z.ai: GLM Latest (free)
+    public enum ZAiGlmLatestFree: Efforts.List {
         /// The levels the model accepts, highest first.
         public static var efforts: [String] { ["max", "high", "low"] }
     }
@@ -3158,6 +3266,34 @@ extension Efforts.Of where Tag == OpenRouterCatalog.DeepseekDeepseekV4_1Flash101
     public static var off: Self { Self(listed: "none") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.DeepseekDeepseekV4_1Flash1214 {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.DeepseekDeepseekV4_1Flash1214Tee {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.FireworksEmber1 {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
@@ -3392,6 +3528,23 @@ extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGemini4Neon {
     public static var low: Self { Self(listed: "low") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGeminiHelium {
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `minimal` effort.
+    public static var minimal: Self { Self(listed: "minimal") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGeminiNanoBanana2_1 {
     /// The `high` effort.
     public static var high: Self { Self(listed: "high") }
@@ -3461,6 +3614,26 @@ extension Efforts.Of where Tag == OpenRouterCatalog.MetaMuseEmber {
     public static var minimal: Self { Self(listed: "minimal") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.MetaMuseEmber1_1 {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `minimal` effort.
+    public static var minimal: Self { Self(listed: "minimal") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.MetaMuseEmber1_1Free {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
@@ -3479,6 +3652,20 @@ extension Efforts.Of where Tag == OpenRouterCatalog.MetaMuseEmber1_1Free {
 
     /// The `minimal` effort.
     public static var minimal: Self { Self(listed: "minimal") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.MetaMuseGlimmer1_5 {
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
 }
 
 extension Efforts.Of where Tag == OpenRouterCatalog.MetaMuseGlimmer30b {
@@ -3654,6 +3841,28 @@ extension Efforts.Of where Tag == OpenRouterCatalog.MinimaxMinimaxM4 {
     public static var low: Self { Self(listed: "low") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.MistralaiMistral5Flash {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.MistralaiMistral5Nano {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.MistralaiMistralLarge4_0 {
     /// The `high` effort.
     public static var high: Self { Self(listed: "high") }
@@ -3693,6 +3902,20 @@ extension Efforts.Of where Tag == OpenRouterCatalog.MoonshotaiKimiK3 {
 }
 
 extension Efforts.Of where Tag == OpenRouterCatalog.MoonshotaiKimiK3_1Pro {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.MoonshotaiKimiK3Tee {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
 
@@ -4527,6 +4750,28 @@ extension Efforts.Of where Tag == OpenRouterCatalog.PerceptronPerceptronMk1_5 {
     public static var off: Self { Self(listed: "none") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.PrimeIntellectIntellect4 {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.PrimeIntellectIntellect4Free {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.PrismMlTernaryBonsai2_27b {
     /// The `xhigh` effort.
     public static var xhigh: Self { Self(listed: "xhigh") }
@@ -5183,6 +5428,17 @@ extension Efforts.Of where Tag == OpenRouterCatalog.ZAiGlm5_3Prime {
     public static var low: Self { Self(listed: "low") }
 }
 
+extension Efforts.Of where Tag == OpenRouterCatalog.ZAiGlm5_3Free {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
 extension Efforts.Of where Tag == OpenRouterCatalog.ZAiGlm5_4 {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
@@ -5344,6 +5600,26 @@ extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGeminiFlashLatest {
 
     /// The `low` effort.
     public static var low: Self { Self(listed: "low") }
+
+    /// The `minimal` effort.
+    public static var minimal: Self { Self(listed: "minimal") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGeminiHeliumLatest {
+    /// The `xhigh` effort.
+    public static var xhigh: Self { Self(listed: "xhigh") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `medium` effort.
+    public static var medium: Self { Self(listed: "medium") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `minimal` effort.
+    public static var minimal: Self { Self(listed: "minimal") }
 }
 
 extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGeminiHydrogenLatest {
@@ -5386,6 +5662,20 @@ extension Efforts.Of where Tag == OpenRouterCatalog.GoogleGeminiProLatest {
 }
 
 extension Efforts.Of where Tag == OpenRouterCatalog.MoonshotaiKimiLatest {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+
+    /// The `none` effort, which turns reasoning off.
+    public static var off: Self { Self(listed: "none") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.MoonshotaiKimiLatestTee {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
 
@@ -5541,6 +5831,17 @@ extension Efforts.Of where Tag == OpenRouterCatalog.ZAiGlmFlashLatestTee {
 }
 
 extension Efforts.Of where Tag == OpenRouterCatalog.ZAiGlmLatest {
+    /// The `max` effort.
+    public static var max: Self { Self(listed: "max") }
+
+    /// The `high` effort.
+    public static var high: Self { Self(listed: "high") }
+
+    /// The `low` effort.
+    public static var low: Self { Self(listed: "low") }
+}
+
+extension Efforts.Of where Tag == OpenRouterCatalog.ZAiGlmLatestFree {
     /// The `max` effort.
     public static var max: Self { Self(listed: "max") }
 

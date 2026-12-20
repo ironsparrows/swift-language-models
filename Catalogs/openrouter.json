@@ -673,6 +673,7 @@
       "cachesOnlyMarkedPrompts" : true,
       "contextSize" : 200000,
       "displayName" : "Anthropic: Claude Opus 4.1",
+      "expirationDate" : "2027-01-08",
       "id" : "anthropic/claude-opus-4.1",
       "inputModalities" : [
         "file",
@@ -1870,6 +1871,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -1913,6 +1915,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -2057,6 +2060,95 @@
     },
     {
       "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "high",
+      "displayName" : "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "id" : "deepseek/deepseek-v4.1-flash-1214",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "onByDefault",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "releasedAt" : 1797250980,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "strict_tool_schemas",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "high",
+      "displayName" : "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "id" : "deepseek/deepseek-v4.1-flash-1214:tee",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "onByDefault",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "releasedAt" : 1797250980,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 262144,
       "displayName" : "Elorian: Glimpse",
       "id" : "elorian/glimpse",
@@ -2140,6 +2232,7 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 32768,
       "displayName" : "Google: Nano Banana (Gemini 2.5 Flash Image)",
+      "expirationDate" : "2027-03-15",
       "id" : "google/gemini-2.5-flash-image",
       "inputModalities" : [
         "image",
@@ -2204,6 +2297,7 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1048576,
       "displayName" : "Google: Gemini 2.5 Pro Preview 06-05",
+      "expirationDate" : "2026-12-28",
       "id" : "google/gemini-2.5-pro-preview",
       "inputModalities" : [
         "audio",
@@ -2310,6 +2404,7 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 65536,
       "displayName" : "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+      "expirationDate" : "2026-12-28",
       "id" : "google/gemini-3-pro-image-preview",
       "inputModalities" : [
         "image",
@@ -2374,6 +2469,7 @@
       "contextSize" : 65536,
       "defaultReasoningEffort" : "minimal",
       "displayName" : "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+      "expirationDate" : "2026-12-28",
       "id" : "google/gemini-3.1-flash-image-preview",
       "inputModalities" : [
         "image",
@@ -2480,6 +2576,7 @@
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "minimal",
       "displayName" : "Google: Gemini 3.1 Flash Lite Preview",
+      "expirationDate" : "2026-12-28",
       "id" : "google/gemini-3.1-flash-lite-preview",
       "inputModalities" : [
         "audio",
@@ -2673,6 +2770,7 @@
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "medium",
       "displayName" : "Google: Gemini 3.6 Flash",
+      "expirationDate" : "2027-01-28",
       "id" : "google/gemini-3.6-flash",
       "inputModalities" : [
         "audio",
@@ -2712,6 +2810,7 @@
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "medium",
       "displayName" : "Google: Gemini 3.7 Flash",
+      "expirationDate" : "2027-01-28",
       "id" : "google/gemini-3.7-flash",
       "inputModalities" : [
         "audio",
@@ -2922,6 +3021,46 @@
         "low"
       ],
       "releasedAt" : 1795006977,
+      "supportedParameters" : [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "medium",
+      "displayName" : "Google: Gemini Helium",
+      "id" : "google/gemini-helium",
+      "inputModalities" : [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "releasedAt" : 1797612338,
       "supportedParameters" : [
         "include_reasoning",
         "max_tokens",
@@ -3233,6 +3372,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -3389,7 +3529,7 @@
     },
     {
       "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 131072,
+      "contextSize" : 262144,
       "displayName" : "Google: Gemma 4 31B (TEE)",
       "id" : "google/gemma-4-31b-it:tee",
       "inputModalities" : [
@@ -3416,6 +3556,7 @@
         "response_format",
         "seed",
         "stop",
+        "strict_tool_schemas",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -3469,6 +3610,32 @@
 
       ],
       "releasedAt" : 1774907286,
+      "supportedParameters" : [
+        "max_tokens",
+        "response_format",
+        "seed",
+        "temperature",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "displayName" : "Google: Lyria 4",
+      "id" : "google/lyria-4",
+      "inputModalities" : [
+        "audio",
+        "text"
+      ],
+      "outputModalities" : [
+        "audio",
+        "text"
+      ],
+      "reasoning" : "unsupported",
+      "reasoningEfforts" : [
+
+      ],
+      "releasedAt" : 1797376078,
       "supportedParameters" : [
         "max_tokens",
         "response_format",
@@ -3569,13 +3736,10 @@
       "supportedParameters" : [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
-        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
@@ -3585,45 +3749,6 @@
         "tools",
         "top_k",
         "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 131072,
-      "displayName" : "inclusionAI: Ling 3.0 Flash VL",
-      "expirationDate" : "2026-12-15",
-      "id" : "inclusionai/ling-3.0-flash-vl",
-      "inputModalities" : [
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "onByDefault",
-      "reasoningEfforts" : [
-
-      ],
-      "releasedAt" : 1789056114,
-      "supportedParameters" : [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
         "top_p"
       ]
     },
@@ -3833,6 +3958,27 @@
         "temperature",
         "top_k",
         "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 32000,
+      "displayName" : "MagicPath: Juice 1",
+      "id" : "juice/juice-1",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "unsupported",
+      "reasoningEfforts" : [
+
+      ],
+      "releasedAt" : 1797368414,
+      "supportedParameters" : [
+
       ]
     },
     {
@@ -4071,6 +4217,7 @@
         "max_tokens",
         "presence_penalty",
         "repetition_penalty",
+        "response_format",
         "seed",
         "stop",
         "structured_outputs",
@@ -4268,8 +4415,8 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "max",
-      "displayName" : "Meta: Muse Ember 1.1 (free)",
-      "id" : "meta/muse-ember-1.1:free",
+      "displayName" : "Meta: Muse Ember 1.1",
+      "id" : "meta/muse-ember-1.1",
       "inputModalities" : [
         "audio",
         "file",
@@ -4298,6 +4445,50 @@
         "repetition_penalty",
         "response_format",
         "seed",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "medium",
+      "displayName" : "Meta: Muse Glimmer 1.5",
+      "id" : "meta/muse-glimmer-1.5",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "knowledgeCutoff" : "2026-02-28",
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "releasedAt" : 1797630757,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -4432,45 +4623,6 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "medium",
-      "displayName" : "Meta: Muse Spark 1.2 Contributor",
-      "id" : "meta/muse-spark-1.2-contributor",
-      "inputModalities" : [
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "xhigh",
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "releasedAt" : 1787336476,
-      "supportedParameters" : [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 1048576,
-      "defaultReasoningEffort" : "medium",
       "displayName" : "Meta: Muse Spark 1.3",
       "id" : "meta/muse-spark-1.3",
       "inputModalities" : [
@@ -4500,46 +4652,6 @@
         "repetition_penalty",
         "response_format",
         "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 1048576,
-      "defaultReasoningEffort" : "medium",
-      "displayName" : "Meta: Muse Spark 1.3 Contributor",
-      "id" : "meta/muse-spark-1.3-contributor",
-      "inputModalities" : [
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "mandatory",
-      "reasoningEfforts" : [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "releasedAt" : 1788381519,
-      "supportedParameters" : [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -4818,7 +4930,7 @@
     },
     {
       "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 1000000,
+      "contextSize" : 1048576,
       "defaultReasoningEffort" : "max",
       "displayName" : "MiniMax: MiniMax M4",
       "id" : "minimax/minimax-m4",
@@ -4840,14 +4952,23 @@
       ],
       "releasedAt" : 1796311489,
       "supportedParameters" : [
+        "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
+        "logprobs",
         "max_tokens",
+        "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "stop",
+        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
+        "top_k",
+        "top_logprobs",
         "top_p"
       ]
     },
@@ -4975,6 +5096,82 @@
         "temperature",
         "tool_choice",
         "tools",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "high",
+      "displayName" : "Mistral: Mistral 5 Flash",
+      "id" : "mistralai/mistral-5-flash",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low"
+      ],
+      "releasedAt" : 1797522689,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "high",
+      "displayName" : "Mistral: Mistral 5 Nano",
+      "id" : "mistralai/mistral-5-nano",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low"
+      ],
+      "releasedAt" : 1797522689,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
         "top_p"
       ]
     },
@@ -5344,6 +5541,7 @@
       "supportedParameters" : [
         "frequency_penalty",
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "response_format",
@@ -5379,6 +5577,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -5419,6 +5618,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "parallel_tool_calls",
         "presence_penalty",
@@ -5509,6 +5709,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -5522,6 +5723,48 @@
         "structured_outputs",
         "temperature",
         "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "max",
+      "displayName" : "MoonshotAI: Kimi K3 (TEE)",
+      "id" : "moonshotai/kimi-k3:tee",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "onByDefault",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "releasedAt" : 1784215858,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
         "tools",
         "top_k",
         "top_logprobs",
@@ -5605,6 +5848,42 @@
         "reasoning",
         "repetition_penalty",
         "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 262144,
+      "displayName" : "Nex AGI: Nex-IC",
+      "id" : "nex-agi/nex-ic",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "offByDefault",
+      "reasoningEfforts" : [
+
+      ],
+      "releasedAt" : 1797504610,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -5830,7 +6109,7 @@
     },
     {
       "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 1048576,
+      "contextSize" : 262144,
       "displayName" : "NVIDIA: Nemotron 3.5 Lightning",
       "id" : "nvidia/nemotron-3.5-lightning",
       "inputModalities" : [
@@ -6019,6 +6298,7 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1047576,
       "displayName" : "OpenAI: GPT-4.1 Mini",
+      "expirationDate" : "2027-01-14",
       "id" : "openai/gpt-4.1-mini",
       "inputModalities" : [
         "file",
@@ -6312,6 +6592,7 @@
       "contextSize" : 400000,
       "defaultReasoningEffort" : "medium",
       "displayName" : "OpenAI: GPT-5",
+      "expirationDate" : "2027-02-09",
       "id" : "openai/gpt-5",
       "inputModalities" : [
         "file",
@@ -6384,6 +6665,7 @@
       "contextSize" : 400000,
       "defaultReasoningEffort" : "medium",
       "displayName" : "OpenAI: GPT-5 Nano",
+      "expirationDate" : "2027-02-09",
       "id" : "openai/gpt-5-nano",
       "inputModalities" : [
         "file",
@@ -7799,6 +8081,7 @@
       "releasedAt" : 1796996550,
       "supportedParameters" : [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -7814,6 +8097,7 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 128000,
       "displayName" : "OpenAI: GPT Audio",
+      "expirationDate" : "2027-01-20",
       "id" : "openai/gpt-audio",
       "inputModalities" : [
         "audio",
@@ -7849,6 +8133,7 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 128000,
       "displayName" : "OpenAI: GPT Audio Mini",
+      "expirationDate" : "2027-01-20",
       "id" : "openai/gpt-audio-mini",
       "inputModalities" : [
         "audio",
@@ -8210,6 +8495,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -8319,6 +8605,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -8543,6 +8830,76 @@
         "top_k",
         "top_p",
         "web_search_options"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "max",
+      "displayName" : "Prime Intellect: INTELLECT-4",
+      "id" : "prime-intellect/intellect-4",
+      "inputModalities" : [
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low"
+      ],
+      "releasedAt" : 1797646072,
+      "supportedParameters" : [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "max",
+      "displayName" : "Prime Intellect: INTELLECT-4 (free)",
+      "id" : "prime-intellect/intellect-4:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low"
+      ],
+      "releasedAt" : 1797646072,
+      "supportedParameters" : [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
       ]
     },
     {
@@ -9940,6 +10297,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -10025,10 +10383,8 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
-        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
@@ -10195,6 +10551,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -10245,6 +10602,7 @@
         "response_format",
         "seed",
         "stop",
+        "strict_tool_schemas",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -10768,6 +11126,27 @@
     },
     {
       "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 100000,
+      "displayName" : "ScaleDown: Toolcall Fast (free)",
+      "id" : "scaledown/toolcall-fast:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "unsupported",
+      "reasoningEfforts" : [
+
+      ],
+      "releasedAt" : 1797356898,
+      "supportedParameters" : [
+        "tool_choice",
+        "tools"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1000000,
       "displayName" : "ScaleDown: Toolcall (free)",
       "id" : "scaledown/toolcall:free",
@@ -11153,22 +11532,14 @@
       ],
       "releasedAt" : 1784325956,
       "supportedParameters" : [
-        "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
-        "logprobs",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
         "reasoning",
         "reasoning_effort",
-        "repetition_penalty",
         "stop",
         "temperature",
         "tool_choice",
         "tools",
-        "top_k",
-        "top_logprobs",
         "top_p"
       ]
     },
@@ -11314,6 +11685,7 @@
       "contextSize" : 524288,
       "defaultReasoningEffort" : "high",
       "displayName" : "Thinking Machines: Inkling Small",
+      "expirationDate" : "2026-12-24",
       "id" : "thinkingmachines/inkling-small",
       "inputModalities" : [
         "audio",
@@ -11377,8 +11749,10 @@
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
+        "response_format",
         "seed",
         "stop",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p"
@@ -11871,8 +12245,10 @@
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
+        "response_format",
         "seed",
         "stop",
+        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
@@ -11958,36 +12334,6 @@
     {
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 131072,
-      "displayName" : "Z.ai: GLM 4.5",
-      "expirationDate" : "2026-12-31",
-      "id" : "z-ai/glm-4.5",
-      "inputModalities" : [
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-12-31",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "offByDefault",
-      "reasoningEfforts" : [
-
-      ],
-      "releasedAt" : 1753471347,
-      "supportedParameters" : [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 131072,
       "displayName" : "Z.ai: GLM 4.5 Air",
       "id" : "z-ai/glm-4.5-air",
       "inputModalities" : [
@@ -12007,37 +12353,6 @@
         "include_reasoning",
         "max_tokens",
         "reasoning",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 65536,
-      "displayName" : "Z.ai: GLM 4.5V",
-      "expirationDate" : "2026-12-31",
-      "id" : "z-ai/glm-4.5v",
-      "inputModalities" : [
-        "image",
-        "text"
-      ],
-      "knowledgeCutoff" : "2024-12-31",
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "offByDefault",
-      "reasoningEfforts" : [
-
-      ],
-      "releasedAt" : 1754922288,
-      "supportedParameters" : [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
         "temperature",
         "tool_choice",
         "tools",
@@ -12115,7 +12430,6 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 202752,
       "displayName" : "Z.ai: GLM 4.7",
-      "expirationDate" : "2026-12-31",
       "id" : "z-ai/glm-4.7",
       "inputModalities" : [
         "text"
@@ -12219,34 +12533,6 @@
         "tools",
         "top_k",
         "top_logprobs",
-        "top_p"
-      ]
-    },
-    {
-      "cachesOnlyMarkedPrompts" : false,
-      "contextSize" : 202752,
-      "displayName" : "Z.ai: GLM 5 Turbo",
-      "id" : "z-ai/glm-5-turbo",
-      "inputModalities" : [
-        "text"
-      ],
-      "outputModalities" : [
-        "text"
-      ],
-      "reasoning" : "onByDefault",
-      "reasoningEfforts" : [
-
-      ],
-      "releasedAt" : 1773583573,
-      "supportedParameters" : [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
         "top_p"
       ]
     },
@@ -12609,6 +12895,45 @@
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "max",
+      "displayName" : "Z.ai: GLM 5.3 (free)",
+      "id" : "z-ai/glm-5.3:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low"
+      ],
+      "releasedAt" : 1787086655,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "max",
       "displayName" : "Z.ai: GLM 5.4",
       "id" : "z-ai/glm-5.4",
       "inputModalities" : [
@@ -12834,7 +13159,7 @@
       ]
     },
     {
-      "aliasTarget" : "deepseek/deepseek-v4.1-flash-1017",
+      "aliasTarget" : "deepseek/deepseek-v4.1-flash-1214",
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "high",
@@ -12882,7 +13207,7 @@
       ]
     },
     {
-      "aliasTarget" : "deepseek/deepseek-v4.1-flash-1017",
+      "aliasTarget" : "deepseek/deepseek-v4.1-flash-1214",
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "high",
@@ -12904,16 +13229,24 @@
       ],
       "releasedAt" : 1789399150,
       "supportedParameters" : [
+        "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
+        "temperature",
         "tool_choice",
         "tools",
-        "top_logprobs"
+        "top_k",
+        "top_logprobs",
+        "top_p"
       ]
     },
     {
@@ -12944,6 +13277,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -13045,7 +13379,7 @@
       ]
     },
     {
-      "aliasTarget" : "google/gemini-4-hydrogen",
+      "aliasTarget" : "google/gemini-helium",
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "medium",
@@ -13066,7 +13400,8 @@
         "xhigh",
         "high",
         "medium",
-        "low"
+        "low",
+        "minimal"
       ],
       "releasedAt" : 1777318398,
       "supportedParameters" : [
@@ -13085,12 +13420,12 @@
       ]
     },
     {
-      "aliasTarget" : "google/gemini-4-hydrogen",
+      "aliasTarget" : "google/gemini-helium",
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1048576,
       "defaultReasoningEffort" : "medium",
-      "displayName" : "Google: Gemini Hydrogen Latest",
-      "id" : "~google/gemini-hydrogen-latest",
+      "displayName" : "Google: Gemini Helium Latest",
+      "id" : "~google/gemini-helium-latest",
       "inputModalities" : [
         "audio",
         "file",
@@ -13106,9 +13441,10 @@
         "xhigh",
         "high",
         "medium",
-        "low"
+        "low",
+        "minimal"
       ],
-      "releasedAt" : 1796076157,
+      "releasedAt" : 1797612338,
       "supportedParameters" : [
         "include_reasoning",
         "max_tokens",
@@ -13251,6 +13587,49 @@
       ]
     },
     {
+      "aliasTarget" : "moonshotai/kimi-k3",
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "max",
+      "displayName" : "MoonshotAI: Kimi Latest (TEE)",
+      "id" : "~moonshotai/kimi-latest:tee",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "onByDefault",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low",
+        "none"
+      ],
+      "releasedAt" : 1777318428,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
       "aliasTarget" : "moonshotai/kimi-k3.1-pro",
       "cachesOnlyMarkedPrompts" : false,
       "contextSize" : 1048576,
@@ -13278,6 +13657,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -13324,6 +13704,7 @@
       "releasedAt" : 1789130932,
       "supportedParameters" : [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -13721,6 +14102,46 @@
         "top_logprobs",
         "top_p"
       ]
+    },
+    {
+      "aliasTarget" : "z-ai/glm-5.3",
+      "cachesOnlyMarkedPrompts" : false,
+      "contextSize" : 1048576,
+      "defaultReasoningEffort" : "max",
+      "displayName" : "Z.ai: GLM Latest (free)",
+      "id" : "~z-ai/glm-latest:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "outputModalities" : [
+        "text"
+      ],
+      "reasoning" : "mandatory",
+      "reasoningEfforts" : [
+        "max",
+        "high",
+        "low"
+      ],
+      "releasedAt" : 1787151053,
+      "supportedParameters" : [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
     }
   ],
   "removed" : [
@@ -14088,6 +14509,48 @@
     {
       "model" : {
         "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 131072,
+        "displayName" : "inclusionAI: Ling 3.0 Flash VL",
+        "expirationDate" : "2026-12-15",
+        "id" : "inclusionai/ling-3.0-flash-vl",
+        "inputModalities" : [
+          "image",
+          "text",
+          "video"
+        ],
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "onByDefault",
+        "reasoningEfforts" : [
+
+        ],
+        "releasedAt" : 1789056114,
+        "supportedParameters" : [
+          "frequency_penalty",
+          "include_reasoning",
+          "logit_bias",
+          "max_tokens",
+          "min_p",
+          "presence_penalty",
+          "reasoning",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_p"
+        ]
+      },
+      "removedOn" : "2026-12-20"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
         "contextSize" : 262144,
         "displayName" : "inclusionAI: Ling 3.0 Tiny",
         "id" : "inclusionai/ling-3.0-tiny",
@@ -14352,6 +14815,136 @@
         ]
       },
       "removedOn" : "2026-11-20"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 1048576,
+        "defaultReasoningEffort" : "max",
+        "displayName" : "Meta: Muse Ember 1.1 (free)",
+        "id" : "meta/muse-ember-1.1:free",
+        "inputModalities" : [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "releasedAt" : 1796741635,
+        "supportedParameters" : [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "seed",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_p"
+        ]
+      },
+      "removedOn" : "2026-12-20"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 1048576,
+        "defaultReasoningEffort" : "medium",
+        "displayName" : "Meta: Muse Spark 1.2 Contributor",
+        "id" : "meta/muse-spark-1.2-contributor",
+        "inputModalities" : [
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "releasedAt" : 1787336476,
+        "supportedParameters" : [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_p"
+        ]
+      },
+      "removedOn" : "2026-12-20"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 1048576,
+        "defaultReasoningEffort" : "medium",
+        "displayName" : "Meta: Muse Spark 1.3 Contributor",
+        "id" : "meta/muse-spark-1.3-contributor",
+        "inputModalities" : [
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "releasedAt" : 1788381519,
+        "supportedParameters" : [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "repetition_penalty",
+          "response_format",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_p"
+        ]
+      },
+      "removedOn" : "2026-12-20"
     },
     {
       "model" : {
@@ -16112,6 +16705,147 @@
         ]
       },
       "removedOn" : "2026-11-11"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 131072,
+        "displayName" : "Z.ai: GLM 4.5",
+        "expirationDate" : "2026-12-31",
+        "id" : "z-ai/glm-4.5",
+        "inputModalities" : [
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-12-31",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "offByDefault",
+        "reasoningEfforts" : [
+
+        ],
+        "releasedAt" : 1753471347,
+        "supportedParameters" : [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_p"
+        ]
+      },
+      "removedOn" : "2026-12-20"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 65536,
+        "displayName" : "Z.ai: GLM 4.5V",
+        "expirationDate" : "2026-12-31",
+        "id" : "z-ai/glm-4.5v",
+        "inputModalities" : [
+          "image",
+          "text"
+        ],
+        "knowledgeCutoff" : "2024-12-31",
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "offByDefault",
+        "reasoningEfforts" : [
+
+        ],
+        "releasedAt" : 1754922288,
+        "supportedParameters" : [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_p"
+        ]
+      },
+      "removedOn" : "2026-12-20"
+    },
+    {
+      "model" : {
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 202752,
+        "displayName" : "Z.ai: GLM 5 Turbo",
+        "id" : "z-ai/glm-5-turbo",
+        "inputModalities" : [
+          "text"
+        ],
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "onByDefault",
+        "reasoningEfforts" : [
+
+        ],
+        "releasedAt" : 1773583573,
+        "supportedParameters" : [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "response_format",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_k",
+          "top_p"
+        ]
+      },
+      "removedOn" : "2026-12-20"
+    },
+    {
+      "model" : {
+        "aliasTarget" : "google/gemini-4-hydrogen",
+        "cachesOnlyMarkedPrompts" : false,
+        "contextSize" : 1048576,
+        "defaultReasoningEffort" : "medium",
+        "displayName" : "Google: Gemini Hydrogen Latest",
+        "id" : "~google/gemini-hydrogen-latest",
+        "inputModalities" : [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "outputModalities" : [
+          "text"
+        ],
+        "reasoning" : "mandatory",
+        "reasoningEfforts" : [
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "releasedAt" : 1796076157,
+        "supportedParameters" : [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "seed",
+          "stop",
+          "structured_outputs",
+          "temperature",
+          "tool_choice",
+          "tools",
+          "top_p"
+        ]
+      },
+      "removedOn" : "2026-12-20"
     }
   ],
   "source" : "openrouter",
