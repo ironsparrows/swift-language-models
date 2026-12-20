@@ -16,6 +16,7 @@ extension ModelRemovals {
         "dots-studio/dots-3-note-preview:free": Date(timeIntervalSince1970: 1_795_910_400),
         "google/gemini-2.5-flash": Date(timeIntervalSince1970: 1_796_515_200),
         "google/gemini-2.5-pro": Date(timeIntervalSince1970: 1_796_515_200),
+        "inclusionai/ling-3.0-flash-vl": Date(timeIntervalSince1970: 1_797_724_800),
         "inclusionai/ling-3.0-tiny": Date(timeIntervalSince1970: 1_796_515_200),
         "inclusionai/ling-3.2-flash:free": Date(timeIntervalSince1970: 1_795_910_400),
         "liquid/lfm-2.5-2.6b": Date(timeIntervalSince1970: 1_794_528_000),
@@ -23,6 +24,9 @@ extension ModelRemovals {
         "mancer/weaver": Date(timeIntervalSince1970: 1_796_515_200),
         "meituan/longcat-2.0": Date(timeIntervalSince1970: 1_795_219_200),
         "meta-llama/llama-3.2-1b-instruct": Date(timeIntervalSince1970: 1_795_132_800),
+        "meta/muse-ember-1.1:free": Date(timeIntervalSince1970: 1_797_724_800),
+        "meta/muse-spark-1.2-contributor": Date(timeIntervalSince1970: 1_797_724_800),
+        "meta/muse-spark-1.3-contributor": Date(timeIntervalSince1970: 1_797_724_800),
         "minimax/minimax-m1": Date(timeIntervalSince1970: 1_794_268_800),
         "mistralai/devstral-2512": Date(timeIntervalSince1970: 1_796_515_200),
         "mistralai/mistral-large": Date(timeIntervalSince1970: 1_796_515_200),
@@ -72,5 +76,9 @@ extension ModelRemovals {
         "xiaomi/mimo-v2.5": Date(timeIntervalSince1970: 1_795_910_400),
         "xiaomi/mimo-v2.5-pro": Date(timeIntervalSince1970: 1_795_910_400),
         "xingchen-agi/xing4.0-29b-a4b:free": Date(timeIntervalSince1970: 1_794_355_200),
+        "z-ai/glm-4.5": Date(timeIntervalSince1970: 1_797_724_800),
+        "z-ai/glm-4.5v": Date(timeIntervalSince1970: 1_797_724_800),
+        "z-ai/glm-5-turbo": Date(timeIntervalSince1970: 1_797_724_800),
+        "~google/gemini-hydrogen-latest": Date(timeIntervalSince1970: 1_797_724_800),
     ])
 }
